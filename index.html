@@ -1,0 +1,1889 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OneX Media - Digital Marketing Agency</title>
+    
+    <link rel="icon" type="image/png" href="logo.png">    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="canvas-container"></div>
+
+   <header>
+        <div class="container navbar">
+            
+            <div class="logo" onclick="showPage('home')" style="display: flex; align-items: center; gap: 15px; cursor: pointer;">
+                
+                <div style="
+                    width: 55px; 
+                    height: 55px; 
+                    background: #ffffff; 
+                    border-radius: 50%; 
+                    box-shadow: 0 5px 15px rgba(0,0,0,0.1); 
+                    display: flex; 
+                    align-items: center; 
+                    justify-content: center; 
+                    border: 2px solid #f5f5f5; 
+                    transition: transform 0.3s ease;
+                "
+                onmouseover="this.style.transform='scale(1.1)'" 
+                onmouseout="this.style.transform='scale(1)'">
+                    
+                    <img src="logos.png" alt="OneX Media" style="height: 30px; width: auto; object-fit: contain;">
+                </div>
+
+                <div style="font-size: 24px; font-weight: 900; color: #333; letter-spacing: -0.5px;">
+                    OneX<span style="color: #4f9fc2;"> Media</span>
+                </div>
+
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a class="nav-item" onclick="showPage('home')">Home</a></li>
+                <li><a class="nav-item" onclick="showPage('about')">About Us</a></li>
+                <li class="dropdown">
+    <a class="nav-item dropdown-trigger" href="javascript:void(0)" onclick="toggleMobileDropdown(event)">
+        Services <i class="fas fa-chevron-down dropdown-arrow"></i>
+    </a>
+    <ul class="dropdown-menu" id="servicesDropdown">
+        <li><a class="dropdown-link" onclick="showPage('service-seo')"><i class="fas fa-bullhorn"></i> Influencer Marketing</a></li>
+        <li><a class="dropdown-link" onclick="showPage('service-smm')"><i class="fas fa-share-alt"></i> Social Media Marketing</a></li>
+        <li><a class="dropdown-link" onclick="showPage('service-ppc')"><i class="fas fa-ad"></i> PPC Ads</a></li>
+        <li><a class="dropdown-link" onclick="showPage('service-web')"><i class="fas fa-laptop-code"></i> Website Development</a></li>
+        <li><a class="dropdown-link" onclick="showPage('service-graphic')"><i class="fas fa-paint-brush"></i> Graphic Design</a></li>
+        <li><a class="dropdown-link" onclick="showPage('service-video')"><i class="fas fa-video"></i> Video Editing</a></li>
+    </ul>
+</li>
+                <li><a class="nav-item" onclick="showPage('blog')">Blog</a></li>
+                <li><a class="nav-item" onclick="showPage('contact')">Contact Us</a></li>
+            </ul>
+
+            <a href="https://wa.me/+918853326248" class="header-cta"><i class="fab fa-whatsapp"></i> +91 8853326248</a>
+            <div class="hamburger" onclick="toggleMenu()"><i class="fas fa-bars"></i></div>
+        </div>
+    </header>
+
+    <div id="home" class="page-section active-section">
+        
+        <section class="hero">
+            <div class="container hero-content">
+                <div class="hero-text">
+                    <h4 class="text-orange">🚀 OneX Media Digital Agency</h4>
+                    <h1>We Help Brands Get More Leads, Sales & Visibility</h1>
+                    <p style="font-size: 18px; margin-bottom: 30px;">Data-driven digital marketing strategies that help businesses grow faster using SEO, Social Media & Paid Ads.</p>
+                    <div style="display: flex; gap: 15px; flex-wrap: wrap;">
+                    <a href="form.html">
+                         <button class="btn">👉 Get Free Strategy form</button>
+                            </a>                     
+                            <button class="btn-outline" onclick="window.location.href='audit.html'">
+                                    START FREE INFLUENCER PLAN                            </button>
+                    </div>
+                </div>
+                
+                <div class="hero-img-wrap" id="hero-tilt-container">
+                    <img src="https://images.unsplash.com/photo-1557683316-973673baf926?auto=format&fit=crop&w=600&q=80" class="hero-bg-shape float-slow" style="border-radius: 50%; opacity: 0.1;">
+                    <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=600&q=80" class="main-hero-img" alt="Digital Marketing Expert" style="border-radius: 0 0 200px 200px;">
+                    
+                    <div class="hero-card card-pos-1"><div class="card-icon icon-purple"><i class="fas fa-search-dollar"></i></div><div class="card-text"><h5>SEO Audit</h5><span>Ranking #1</span></div></div>
+                    <div class="hero-card card-pos-2"><div class="card-icon icon-orange"><i class="fas fa-chart-line"></i></div><div class="card-text"><h5>Growth</h5><span>+150% Sales</span></div></div>
+                    <div class="hero-card card-pos-3"><div class="card-icon icon-blue"><i class="fas fa-star"></i></div><div class="card-text"><h5>4.9/5</h5><span>Rating</span></div></div>
+                </div>
+            </div>
+        </section>
+        <div class="text-center">
+    <h1>Our Technology & Marketing Stack</h1>
+</div>
+    <section class="client-marquee">
+    <div class="marquee-wrapper">
+        <div class="marquee-track">
+            
+            <div class="client-group">
+                <div class="client-item">
+                    <img src="1logo-removebg-preview.png" alt="OnexMedia">
+                </div>
+                <div class="client-item">
+                    <img src="2logo-removebg-preview.png" alt="Apple">
+                </div>
+                <div class="client-item">
+                    <img src="3logo-removebg-preview.png" alt="Amazon">
+                </div>
+                <div class="client-item">
+                    <img src="4logo-removebg-preview.png" alt="Microsoft">
+                </div>
+                 <div class="client-item">
+                    <img src="5logo-removebg-preview.png" alt="Microsoft">
+                </div>
+                <div class="client-item">
+                    <img src="10logo-removebg-preview.png" alt="Microsoft">
+                </div>
+                <div class="client-item">
+                    <img src="6logo-removebg-preview.png" alt="Microsoft">
+                </div>
+                <div class="client-item">
+                    <img src="10logo-removebg-preview.png" alt="Microsoft">
+                </div>
+                <div class="client-item">
+                    <img src="8logo-removebg-preview.png" alt="Microsoft">
+                </div>
+                <div class="client-item">   
+                    <img src="9logo-removebg-preview.png" alt="Microsoft">
+                </div>
+            </div>
+
+            <div class="client-group">
+                 <div class="client-item">
+                    <img src="1logo-removebg-preview.png" alt="OnexMedia">
+                </div>
+                <div class="client-item">
+                    <img src="2logo-removebg-preview.png" alt="Apple">
+                </div>
+                <div class="client-item">
+                    <img src="3logo-removebg-preview.png" alt="Amazon">
+                </div>
+                <div class="client-item">
+                    <img src="4logo-removebg-preview.png" alt="Microsoft">
+                </div>
+                 <div class="client-item">
+                    <img src="5logo-removebg-preview.png" alt="Microsoft">
+                </div>
+                <div class="client-item">
+                    <img src="6logo-removebg-preview.png" alt="Microsoft">
+                </div>
+                <div class="client-item">
+                    <img src="8logo-removebg-preview.png" alt="Microsoft">
+                </div>
+                <div class="client-item">
+                    <img src="9logo-removebg-preview.png" alt="Microsoft">
+                </div>
+                <div class="client-item">
+                    <img src="10logo-removebg-preview.png" alt="Microsoft">
+                </div>
+            </div>
+            
+        </div>
+    </div>
+</section>
+        <section class="stats-bar">
+            <div class="container stats-grid">
+                <div class="stat-item">
+                    <h3>150+</h3>
+                    <p>Global Clients</p>
+                </div>
+                <div class="stat-item">
+                    <h3>5+</h3>
+                    <p>Industry Experience</p>
+                </div>
+                <div class="stat-item">
+                    <h3>30K+</h3>
+                    <p>Influencers Database | Pan-India</p>
+                </div>
+            </div>
+        </section>
+        
+       <section class="client-marquee">
+    <div class="marquee-wrapper">
+        <div class="marquee-track">
+            
+            <div class="client-group">
+                <div class="client-item">
+                    <img src="f_logo-removebg-preview.png" alt="OnexMedia">
+                </div>
+                <div class="client-item">
+                    <img src="A_logo-removebg-preview.png" alt="Apple">
+                </div>
+                <div class="client-item">
+                    <img src="T_logo-removebg-preview.png" alt="Amazon">
+                </div>
+                <div class="client-item">
+                    <img src="fA_logo-removebg-preview.png" alt="Microsoft">
+                </div>
+                 <div class="client-item">
+                    <img src="5_p_logo-removebg-preview.png" alt="Microsoft">
+                </div>
+            </div>
+
+            <div class="client-group">
+                 <div class="client-item">
+                    <img src="f_logo-removebg-preview.png" alt="OnexMedia">
+                </div>
+                <div class="client-item">
+                    <img src="A_logo-removebg-preview.png" alt="Apple">
+                </div>
+                <div class="client-item">
+                    <img src="T_logo-removebg-preview.png" alt="Amazon">
+                </div>
+                <div class="client-item">
+                    <img src="fA_logo-removebg-preview.png" alt="Microsoft">
+                </div>
+                 <div class="client-item">
+                    <img src="5_p_logo-removebg-preview.png" alt="Microsoft">
+                </div>
+            </div>
+            
+        </div>
+    </div>
+</section>
+
+       <section class="section-padding text-center">
+    <div class="container">
+        <h2 class="text-purple" style="font-size: 32px; margin-bottom: 10px;">Our Best Digital Marketing Services</h2>
+        <p style="margin-bottom: 50px; color: #666; max-width: 700px; margin-left:auto; margin-right:auto;">We focus on strategies that bring you high-quality leads and consistent sales.</p>
+        
+        <div class="grid-3">
+            
+            <div class="service-card" onclick="showPage('service-seo')">
+                <img src="https://cdn-icons-png.flaticon.com/512/2721/2721291.png" class="service-icon">
+                <h3>Influencer Marketing</h3>
+                <p>Rank on Google & get free organic leads.</p>
+                <div style="background: #f3e5f5; color: #7b1fa2; font-weight: 700; padding: 5px 10px; border-radius: 5px; display: inline-block; margin: 10px 0;">
+                    Starts at ₹3,000 - ₹5,000
+                </div>
+                <br>
+                <a class="text-orange" style="font-weight:bold;">Read More</a>
+            </div>
+
+            <div class="service-card" onclick="showPage('service-smm')">
+                <img src="https://cdn-icons-png.flaticon.com/512/1968/1968666.png" class="service-icon">
+                <h3>Social Media</h3>
+                <p>Instagram & Facebook Growth Strategy.</p>
+                <div style="background: #f3e5f5; color: #7b1fa2; font-weight: 700; padding: 5px 10px; border-radius: 5px; display: inline-block; margin: 10px 0;">
+                    Starts at ₹8,000 <span style="font-size: 12px; font-weight: 400;">/ Month</span>
+                </div>
+                <br>
+                <a class="text-orange" style="font-weight:bold;">Read More</a>
+            </div>
+
+            <div class="service-card" onclick="showPage('service-web')">
+                <img src="https://cdn-icons-png.flaticon.com/512/1005/1005141.png" class="service-icon">
+                <h3>Website Development</h3>
+                <p>Fast, high-converting websites.</p>
+                <div style="background: #f3e5f5; color: #7b1fa2; font-weight: 700; padding: 5px 10px; border-radius: 5px; display: inline-block; margin: 10px 0;">
+                    Starts at ₹3,000
+                </div>
+                <br>
+                <a class="text-orange" style="font-weight:bold;">Read More</a>
+            </div>
+
+            <div class="service-card" onclick="showPage('service-graphic')">
+                <img src="https://cdn-icons-png.flaticon.com/512/2972/2972131.png" class="service-icon">
+                <h3>Graphic Designing</h3>
+                <p>Visuals that build brand identity.</p>
+                <div style="background: #f3e5f5; color: #7b1fa2; font-weight: 700; padding: 5px 10px; border-radius: 5px; display: inline-block; margin: 10px 0;">
+                    Starts at ₹3,000 <span style="font-size: 12px; font-weight: 400;">/ Package</span>
+                </div>
+                <br>
+                <a class="text-orange" style="font-weight:bold;">Read More</a>
+            </div>
+
+            <div class="service-card" onclick="showPage('service-ppc')">
+                <img src="https://cdn-icons-png.flaticon.com/512/2620/2620582.png" class="service-icon">
+                <h3>PPC Ads</h3>
+                <p>Google & Meta Ads for instant leads.</p>
+                <div style="background: #f3e5f5; color: #7b1fa2; font-weight: 700; padding: 5px 10px; border-radius: 5px; display: inline-block; margin: 10px 0;">
+                    Starts at₹5,000 <span style="font-size: 12px; font-weight: 400;">/ Month</span>
+                </div>
+                <br>
+                <a class="text-orange" style="font-weight:bold;">Read More</a>
+            </div>
+
+            <div class="service-card" onclick="showPage('service-video')">
+                <img src="https://cdn-icons-png.flaticon.com/512/2920/2920349.png" class="service-icon" alt="Video Editing">
+                <h3>Video Editing</h3>
+                <p>Trends. Creativity. Storytelling.</p>
+                <div style="background: #f3e5f5; color: #7b1fa2; font-weight: 700; padding: 5px 10px; border-radius: 5px; display: inline-block; margin: 10px 0;">
+                    Starts at ₹3,000
+                </div>
+                <br>
+                <a class="text-orange" style="font-weight:bold;">Read More</a>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+      <section class="section-padding bg-light">
+            <div class="container row-flex" style="align-items: center;">
+                <div class="col-half">
+                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80" 
+                         class="styled-img" 
+                         alt="Website Development"
+                         style="box-shadow: -20px 20px 0px rgba(93, 46, 142, 0.1);"> </div>
+                <div class="col-half text-content">
+                    <h5 class="text-purple" style="text-transform:uppercase; letter-spacing: 1px;">💻 Website Development</h5>
+                    <h2 style="font-size: 32px; margin-bottom: 20px;">Your Website is Your 24/7 Salesperson</h2>
+                    <p style="color: #666; font-size: 16px; line-height: 1.6;">
+                        A slow or ugly website loses customers. We build high-performance, SEO-friendly websites that turn visitors into paying clients.
+                    </p>
+                    
+                    <ul class="check-list" style="margin-top: 20px; list-style: none; padding-left: 0;">
+                        <li style="margin-bottom: 12px; font-size: 16px;">
+                            <i class="fas fa-rocket text-orange" style="margin-right: 10px;"></i> 
+                            <strong>Blazing Fast Speed</strong> (Under 3s load time)
+                        </li>
+                        <li style="margin-bottom: 12px; font-size: 16px;">
+                            <i class="fas fa-mobile-alt text-orange" style="margin-right: 10px;"></i> 
+                            <strong>100% Mobile Responsive</strong> Design
+                        </li>
+                        <li style="margin-bottom: 15px; font-size: 16px;">
+                            <i class="fab fa-google text-orange" style="margin-right: 10px;"></i> 
+                            <strong>SEO Optimized</strong> Structure
+                        </li>
+                    </ul>
+                    <button class="btn" onclick="showPage('service-web')">Build My Website</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-padding">
+            <div class="container row-flex" style="align-items: center; flex-direction: row-reverse;">
+                <div class="col-half">
+                    <img src="https://images.unsplash.com/photo-1611162616305-c69b3fa7fbe0?auto=format&fit=crop&w=800&q=80" 
+                         class="styled-img" 
+                         alt="Social Media Growth"
+                         style="box-shadow: 20px 20px 0px rgba(246, 173, 85, 0.2);"> </div>
+                <div class="col-half text-content">
+                    <h5 class="text-orange" style="text-transform:uppercase; letter-spacing: 1px;">📱 Social Media Marketing</h5>
+                    <h2 style="font-size: 32px; margin-bottom: 20px;">Turn Followers Into Loyal Customers</h2>
+                    <p style="color: #666; font-size: 16px; line-height: 1.6;">
+                        Don't just post content—build a brand. We create data-driven social media strategies that increase engagement and build a community around your business.
+                    </p>
+                    
+                    <ul class="check-list" style="margin-top: 20px; list-style: none; padding-left: 0;">
+                        <li style="margin-bottom: 12px; font-size: 16px;">
+                            <i class="fas fa-bullhorn text-purple" style="margin-right: 10px;"></i> 
+                            <strong>Viral Content Strategy</strong> (Reels & Posts)
+                        </li>
+                        <li style="margin-bottom: 12px; font-size: 16px;">
+                            <i class="fas fa-users text-purple" style="margin-right: 10px;"></i> 
+                            <strong>Community Engagement</strong> & Management
+                        </li>
+                        <li style="margin-bottom: 15px; font-size: 16px;">
+                            <i class="fas fa-chart-pie text-purple" style="margin-right: 10px;"></i> 
+                            <strong>Weekly Growth Reports</strong>
+                        </li>
+                    </ul>
+                    <button class="btn-outline" onclick="showPage('service-smm')">Grow Your Brand</button>
+                </div>
+            </div>
+        </section>
+
+       <section class="section-padding">
+    <div class="container">
+        
+        <div class="text-center" style="margin-bottom: 80px;">
+            <h3 class="text-orange" style="text-transform: uppercase; letter-spacing: 1px; font-weight: 700;">Our Expertise</h3>
+            <h2 class="text-purple" style="font-size: 36px; margin-top: 10px;">Let’s take your company’s online presence to new heights</h2>
+            <div style="width: 60px; height: 3px; background: var(--brand-orange); margin: 20px auto;"></div>
+        </div>
+
+        <div class="row-flex" style="align-items: center; margin-bottom: 80px; gap: 50px;">
+            <div class="col-half text-content">
+                <div style="background: #fff0f6; width: 50px; height: 50px; display: flex; align-items: center; justify-content: center; border-radius: 12px; margin-bottom: 20px;">
+                    <i class="fas fa-paint-brush" style="font-size: 24px; color: #e91e63;"></i>
+                </div>
+                <h3 style="font-size: 28px; margin-bottom: 15px;">Graphic Designing</h3>
+                <p style="color: #666; font-size: 16px; line-height: 1.6; margin-bottom: 20px;">
+                    We create visual experiences that help people connect. Good design isn't just about looking good—it's about communication and trust.
+                </p>
+                <ul class="check-list" style="margin-bottom: 25px;">
+                    <li><i class="fas fa-check text-purple"></i> Logo & Brand Identity</li>
+                    <li><i class="fas fa-check text-purple"></i> Social Media Creatives</li>
+                    <li><i class="fas fa-check text-purple"></i> Marketing Collateral</li>
+                </ul>
+                <button class="btn-outline" onclick="showPage('service-graphic')">View Portfolio</button>
+            </div>
+            <div class="col-half">
+                <img src="https://images.unsplash.com/photo-1626785774573-4b799315345d?auto=format&fit=crop&w=800&q=80" 
+                     class="styled-img" 
+                     alt="Graphic Design Art" 
+                     style="box-shadow: 20px 20px 0px rgba(233, 30, 99, 0.1); border-radius: 20px;">
+            </div>
+        </div>
+
+        <div class="row-flex" style="align-items: center; margin-bottom: 80px; gap: 50px; flex-direction: row-reverse;">
+            <div class="col-half text-content">
+                <div style="background: #eef2ff; width: 50px; height: 50px; display: flex; align-items: center; justify-content: center; border-radius: 12px; margin-bottom: 20px;">
+                    <i class="fas fa-code" style="font-size: 24px; color: #4338ca;"></i>
+                </div>
+                <h3 style="font-size: 28px; margin-bottom: 15px;">Website Development</h3>
+                <p style="color: #666; font-size: 16px; line-height: 1.6; margin-bottom: 20px;">
+                    Your website is your digital storefront. We build high-performance, SEO-friendly websites that turn visitors into paying customers.
+                </p>
+                <ul class="check-list" style="margin-bottom: 25px;">
+                    <li><i class="fas fa-check text-purple"></i> Custom & UI Devloper</li>
+                    <li><i class="fas fa-check text-purple"></i> Mobile Responsive</li>
+                    <li><i class="fas fa-check text-purple"></i> SEO Optimized Structure</li>
+                </ul>
+                <button class="btn-outline" onclick="showPage('service-web')">Explore Web Services</button>
+            </div>
+            <div class="col-half">
+                <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=80" 
+                     class="styled-img" 
+                     alt="Web Coding"
+                     style="box-shadow: -20px 20px 0px rgba(67, 56, 202, 0.1); border-radius: 20px;">
+            </div>
+        </div>
+
+        <div class="row-flex" style="align-items: center; gap: 50px;">
+            <div class="col-half text-content">
+                <div style="background: #fff7ed; width: 50px; height: 50px; display: flex; align-items: center; justify-content: center; border-radius: 12px; margin-bottom: 20px;">
+                    <i class="fas fa-bullhorn" style="font-size: 24px; color: #ea580c;"></i>
+                </div>
+                <h3 style="font-size: 28px; margin-bottom: 15px;">Social Media Marketing</h3>
+                <p style="color: #666; font-size: 16px; line-height: 1.6; margin-bottom: 20px;">
+                    Building a powerful online presence that effectively connects your brand with your audience. We turn followers into fans.
+                </p>
+                <ul class="check-list" style="margin-bottom: 25px;">
+                    <li><i class="fas fa-check text-purple"></i> Strategy & Content</li>
+                    <li><i class="fas fa-check text-purple"></i> Instagram & FB Growth</li>
+                    <li><i class="fas fa-check text-purple"></i> Paid Ad Campaigns</li>
+                </ul>
+                <button class="btn-outline" onclick="showPage('service-smm')">Grow Your Socials</button>
+            </div>
+            <div class="col-half">
+                <img src="https://images.unsplash.com/photo-1611162617474-5b21e879e113?auto=format&fit=crop&w=800&q=80" 
+                     class="styled-img" 
+                     alt="Mobile SMM"
+                     style="box-shadow: 20px 20px 0px rgba(234, 88, 12, 0.1); border-radius: 20px;">
+            </div>
+        </div>
+
+    </div>
+</section>
+       <section class="section-padding" style="background: linear-gradient(180deg, #f9f9ff 0%, #ffffff 100%);">
+    <div class="container row-flex" style="align-items: center; gap: 50px;">
+        
+        <div class="col-half" style="position: relative;">
+            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80" 
+                 class="styled-img" 
+                 alt="Business Growth" 
+                 style="box-shadow: 0 20px 40px rgba(0,0,0,0.1); border-radius: 20px;">
+            
+            <div style="position: absolute; bottom: 30px; right: -20px; background: white; padding: 15px 25px; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.15); display: flex; align-items: center; gap: 15px; animation: float-y 4s ease-in-out infinite;">
+                <div style="background: #eef2ff; width: 50px; height: 50px; border-radius: 50%; display: flex; align-items: center; justify-content: center;">
+                    <i class="fas fa-chart-line text-purple" style="font-size: 24px;"></i>
+                </div>
+                <div>
+                    <h4 style="margin: 0; font-size: 18px; color: #333;">+210%</h4>
+                    <p style="margin: 0; font-size: 12px; color: #666;">Yearly Growth</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-half text-content">
+            <h5 class="text-orange" style="text-transform:uppercase; letter-spacing: 1px; font-weight: 700; display: flex; align-items: center; gap: 10px;">
+                <i class="fas fa-bolt"></i> Growth Drives Everything
+            </h5>
+            <h2 style="font-size: 36px; line-height: 1.2; margin-bottom: 20px;">We Turn Data Into Revenue.</h2>
+            <p style="margin-bottom: 30px; color: #555; font-size: 16px;">
+                If you want to expand your business online, you need more than just "likes." We focus on metrics that actually matter: <strong>Leads, Sales, and ROI.</strong>
+            </p>
+
+            <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px;">
+                
+                <div style="background: white; padding: 20px; border-radius: 12px; border: 1px solid #eee; box-shadow: 0 5px 15px rgba(0,0,0,0.03); transition: transform 0.3s;" onmouseover="this.style.transform='translateY(-5px)'" onmouseout="this.style.transform='translateY(0)'">
+                    <h3 class="text-orange" style="font-size: 32px; margin: 0; font-weight: 800;">10+</h3>
+                    <p style="font-size: 14px; color: #666; margin-top: 5px;">Active Partners</p>
+                </div>
+
+                <div style="background: white; padding: 20px; border-radius: 12px; border: 1px solid #eee; box-shadow: 0 5px 15px rgba(0,0,0,0.03); transition: transform 0.3s;" onmouseover="this.style.transform='translateY(-5px)'" onmouseout="this.style.transform='translateY(0)'">
+                    <h3 class="text-purple" style="font-size: 32px; margin: 0; font-weight: 800;">75%</h3>
+                    <p style="font-size: 14px; color: #666; margin-top: 5px;">Avg. ROAS Increase</p>
+                </div>
+
+                <div style="background: white; padding: 20px; border-radius: 12px; border: 1px solid #eee; box-shadow: 0 5px 15px rgba(0,0,0,0.03); transition: transform 0.3s;" onmouseover="this.style.transform='translateY(-5px)'" onmouseout="this.style.transform='translateY(0)'">
+                    <h3 class="text-orange" style="font-size: 32px; margin: 0; font-weight: 800;">50+</h3>
+                    <p style="font-size: 14px; color: #666; margin-top: 5px;">Projects Launched</p>
+                </div>
+
+                <div style="background: white; padding: 20px; border-radius: 12px; border: 1px solid #eee; box-shadow: 0 5px 15px rgba(0,0,0,0.03); transition: transform 0.3s;" onmouseover="this.style.transform='translateY(-5px)'" onmouseout="this.style.transform='translateY(0)'">
+                    <h3 class="text-purple" style="font-size: 32px; margin: 0; font-weight: 800;">24/7</h3>
+                    <p style="font-size: 14px; color: #666; margin-top: 5px;">Support & Analytics</p>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</section>
+        <section class="section-padding text-center">
+            <div class="container">
+                <h2>What our Awesome Customers say?</h2>
+                <br><br>
+                <div class="grid-3">
+                    <div class="testimonial-card"><div class="stars">★★★★★</div><p>“OneX Media helped us generate quality leads in just 2 months. Very professional and transparent team.”</p><h5 class="text-purple" style="margin-top:15px;">- Business Owner, India</h5></div>
+                    <div class="testimonial-card"><div class="stars">★★★★★</div><p>“The team is my Marketing Partner and I am highly Satisfied with the strategy.”</p><h5 class="text-purple" style="margin-top:15px;">- Tarun Singh</h5></div>
+                    <div class="testimonial-card"><div class="stars">★★★★★</div><p>“Great experience working with the team. Delivered exactly what they promised.”</p><h5 class="text-purple" style="margin-top:15px;">- Aryan Shailesh</h5></div>
+                </div>
+            </div>
+        </section>
+
+       <section class="section-padding bg-light">
+    <div class="container row-flex" style="align-items: center; gap: 50px;">
+        
+        <div class="col-half text-content">
+            <h5 class="text-orange" style="text-transform:uppercase; letter-spacing: 1px; font-weight: 700;">
+                <i class="fas fa-crown"></i> Why Choose Us
+            </h5>
+            <h2 class="text-purple" style="font-size: 34px; margin-bottom: 20px;">We Don't Just promise Results. <br>We Engineer Them.</h2>
+            <p style="margin-bottom: 30px; font-size: 16px; color: #555;">
+                We take a holistic approach to digital marketing. By combining <strong>SEO</strong>, <strong>Social Media</strong>, and <strong>PPC</strong>, we create an ecosystem where your brand doesn't just survive—it dominates.
+            </p>
+
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 30px;">
+                
+                <div class="feature-box">
+                    <i class="fas fa-brain text-purple" style="font-size: 24px; margin-top: 5px;"></i>
+                    <div>
+                        <h5>Data-Driven</h5>
+                        <p>Decisions based on analytics, not guesswork.</p>
+                    </div>
+                </div>
+
+                <div class="feature-box">
+                    <i class="fas fa-bullseye text-orange" style="font-size: 24px; margin-top: 5px;"></i>
+                    <div>
+                        <h5>Targeted ROI</h5>
+                        <p>Strategies focused on lowering CPA & high returns.</p>
+                    </div>
+                </div>
+
+                <div class="feature-box">
+                    <i class="fas fa-laptop-code text-orange" style="font-size: 24px; margin-top: 5px;"></i>
+                    <div>
+                        <h5>Innovation</h5>
+                        <p>Using the latest AI & Tech tools.</p>
+                    </div>
+                </div>
+
+                <div class="feature-box">
+                    <i class="fas fa-headset text-purple" style="font-size: 24px; margin-top: 5px;"></i>
+                    <div>
+                        <h5>24/7 Support</h5>
+                        <p>Dedicated account manager for every client.</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <button class="btn" onclick="showPage('about')">Discover Our Methodology</button>
+        </div>
+
+        <div class="col-half" style="position: relative; padding: 20px;">
+            
+            <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=800&q=80" 
+                 style="width:100%; border-radius: 20px; box-shadow: 0 20px 50px rgba(0,0,0,0.1);" 
+                 alt="OneX Media Team Strategy">
+
+            <div style="position: absolute; bottom: 40px; left: -30px; background: white; padding: 15px 20px; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.15); display: flex; align-items: center; gap: 15px; animation: float-y 5s ease-in-out infinite;">
+                <div style="background: #eef2ff; width: 45px; height: 45px; border-radius: 50%; display: flex; align-items: center; justify-content: center;">
+                    <i class="fas fa-smile text-purple" style="font-size: 22px;"></i>
+                </div>
+                <div>
+                    <h4 style="margin: 0; font-size: 16px; color: #333;">98%</h4>
+                    <p style="margin: 0; font-size: 12px; color: #666;">Client Retention</p>
+                </div>
+            </div>
+
+            <div style="position: absolute; top: 40px; right: -20px; background: white; padding: 15px 20px; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.15); display: flex; align-items: center; gap: 15px; animation: float-y 4s ease-in-out infinite reverse;">
+                <div style="background: #fff7ed; width: 45px; height: 45px; border-radius: 50%; display: flex; align-items: center; justify-content: center;">
+                    <i class="fas fa-star text-orange" style="font-size: 22px;"></i>
+                </div>
+                <div>
+                    <h4 style="margin: 0; font-size: 16px; color: #333;">5+ Years</h4>
+                    <p style="margin: 0; font-size: 12px; color: #666;">Industry Leaders</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+        <section class="cta-section">
+            <div class="container">
+                <h2>🚀 Ready to Grow Your Business?</h2>
+                <p style="margin-bottom: 30px; opacity: 0.9;">Get a FREE digital marketing strategy call with our experts.</p>
+                <div style="display: flex; justify-content: center; gap: 20px; flex-wrap: wrap;">
+            <a href="form.html"><button class="btn">👉 Get Free Strategy form</button></a>                    <a href="https://wa.me/+917880903718" class="btn" style="background: #25D366; color: white; text-decoration: none;">👉 WhatsApp Us Now</a>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <div id="about" class="page-section hidden-section">
+        
+        <div class="page-header" style="background-image: linear-gradient(rgba(93, 46, 142, 0.8), rgba(93, 46, 142, 0.8)), url('https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1200&q=80');">
+            <h1>About Us</h1>
+            <p style="font-size: 18px; color: #f0f0f0;">Strategy | Creativity | Data</p>
+        </div>
+
+        <section class="section-padding container row-flex">
+            <div class="col-half text-content">
+                <h4 class="text-orange" style="text-transform: uppercase; letter-spacing: 1px; font-weight: 700;">Who We Are</h4>
+                <h2 style="font-size: 32px; margin-bottom: 20px; line-height: 1.3;">OneX Media: Your Growth Partners</h2>
+                <p>At <strong>OneX Media</strong>, we are a results-driven digital marketing agency dedicated to helping brands grow, engage, and succeed in the digital world.</p>
+                <p>We combine strategy, creativity, and data to deliver impactful marketing solutions that truly make a difference. We believe that every brand has a unique story — our job is to present it to the right audience, at the right time, through the right digital channels.</p>
+                
+                <div style="margin-top: 30px; display: flex; gap: 20px;">
+                    <button class="btn" onclick="showPage('contact')">Let's Build Something Great</button>
+                </div>
+            </div>
+            <div class="col-half">
+                <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=600&q=80" class="styled-img" alt="OneX Media Team">
+            </div>
+        </section>
+
+        <section class="section-padding bg-light">
+            <div class="container row-flex" style="align-items: flex-start; flex-direction: row-reverse;">
+                 <div class="col-half">
+                    <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=600&q=80" class="styled-img" alt="Our Approach">
+                </div>
+                <div class="col-half text-content">
+                    <h2 class="text-purple">What We Do</h2>
+                    <p>We provide end-to-end digital solutions designed to build a strong online presence and measurable growth. Our core services include:</p>
+                    <ul class="check-list" style="margin-top: 20px;">
+                        <li><i class="fas fa-bullhorn text-orange"></i> Influencer & Social Media Marketing</li>
+                        <li><i class="fas fa-laptop-code text-orange"></i> Website Development</li>
+                        <li><i class="fas fa-paint-brush text-orange"></i> Graphic Designing</li>
+                        <li><i class="fas fa-video text-orange"></i> Video Editing</li>
+                    </ul>
+                    <p style="margin-top:15px; font-style: italic;">From brand awareness to lead generation and conversions, we focus on delivering real business results, not just vanity metrics.</p>
+
+                    <h3 style="margin-top: 30px; font-size: 22px; color: var(--brand-purple);">Our Approach</h3>
+                    <p>We don’t believe in one-size-fits-all strategies. Every brand is different, and so is our approach.</p>
+                    <ul class="check-list">
+                        <li><i class="fas fa-check text-purple"></i> Deep understanding of your business goals</li>
+                        <li><i class="fas fa-check text-purple"></i> Custom digital strategies</li>
+                        <li><i class="fas fa-check text-purple"></i> Creative and data-backed execution</li>
+                        <li><i class="fas fa-check text-purple"></i> Transparent reporting and optimization</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-padding text-center">
+            <div class="container">
+                <div class="row-flex" style="gap: 30px;">
+                    <div class="col-half" style="background: #fff; padding: 40px; box-shadow: 0 5px 20px rgba(0,0,0,0.05); border-radius: 10px; border-top: 5px solid var(--brand-orange);">
+                        <i class="fas fa-rocket fa-3x text-orange" style="margin-bottom: 20px;"></i>
+                        <h3>Our Mission</h3>
+                        <p>To empower brands and businesses with innovative digital marketing solutions that drive growth, engagement, and lasting impact.</p>
+                    </div>
+                    <div class="col-half" style="background: #fff; padding: 40px; box-shadow: 0 5px 20px rgba(0,0,0,0.05); border-radius: 10px; border-top: 5px solid var(--brand-purple);">
+                        <i class="fas fa-eye fa-3x text-purple" style="margin-bottom: 20px;"></i>
+                        <h3>Our Vision</h3>
+                        <p>To become a trusted digital growth partner for brands by delivering value-driven marketing, creative excellence, and measurable success.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-padding bg-light text-center">
+            <div class="container">
+                <h2 class="text-purple" style="margin-bottom: 50px;">Why Choose OneX Media?</h2>
+                <div class="grid-3">
+                    <div class="value-card">
+                        <i class="fas fa-chart-line fa-3x text-orange" style="margin-bottom: 20px;"></i>
+                        <h3>Result Oriented</h3>
+                        <p>We focus on building strategies that deliver real business results, not just vanity metrics.</p>
+                    </div>
+                    <div class="value-card">
+                        <i class="fas fa-users fa-3x text-orange" style="margin-bottom: 20px;"></i>
+                        <h3>Creative Execution</h3>
+                        <p>Performance-focused execution with modern design and video storytelling.</p>
+                    </div>
+                    <div class="value-card">
+                        <i class="fas fa-clock fa-3x text-orange" style="margin-bottom: 20px;"></i>
+                        <h3>Clear Communication</h3>
+                        <p>On-time delivery and transparency. We focus on building long-term partnerships.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-section">
+            <div class="container">
+                <h2>Let’s Build Something Great Together</h2>
+                <p style="margin-bottom: 20px;">Whether you are a startup, creator, or established business, OneX Media is here to elevate your digital presence and help your brand stand out in a competitive market.</p>
+                <div style="margin-bottom: 30px; font-size: 18px; color: #fff;">
+                    <p style="margin-bottom: 10px;"><i class="fas fa-envelope"></i> onexmedia.net@gmail.com</p>
+                    <p><i class="fas fa-phone"></i> +91 7880903718</p>
+                </div>
+                <button class="btn-white" onclick="showPage('contact')">Start Your Growth Journey</button>
+            </div>
+        </section>
+    </div>
+
+    <div id="service-seo" class="page-section hidden-section">
+        <div class="page-header" style="background-image: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1557804506-669a67965ba0?auto=format&fit=crop&w=1200&q=80'); background-size: cover; background-position: center;">
+            <div class="header-overlay"></div>
+            <div class="container header-content" data-aos="fade-up">
+                <h1>Influencer Marketing Services</h1>
+                <p>Influence That Feels Real. Campaigns That Deliver Results.</p>
+            </div>
+        </div>
+        
+        <section class="section-padding container sidebar-layout">
+            <div class="content-area text-content" data-aos="fade-up">
+                
+                <img src="https://images.unsplash.com/photo-1511988617509-a57c8a288659?auto=format&fit=crop&w=1200&q=80" class="styled-img mb-30" alt="Influencer Collaboration">
+                
+                <h2 class="text-purple">Influence That Feels Real</h2>
+                <p>At <strong>OneX Media</strong>, we don’t just connect brands with influencers — we create powerful influencer-led campaigns that build trust, visibility, and conversions.</p>
+                
+                <hr style="margin: 30px 0; border: 0; border-top: 1px solid #eee;">
+    
+                <div class="row-flex" style="align-items: center; margin-bottom: 40px;">
+                    <div class="col-half">
+                        <h3 class="text-orange">PAN-INDIA INFLUENCER NETWORK</h3>
+                        <p>We have access to a massive database of creators across every niche.</p>
+                        <ul class="check-list" style="margin-top: 15px;">
+                            <li><i class="fas fa-check-circle text-purple"></i> <strong>50,000+</strong> Influencers across India</li>
+                            <li><i class="fas fa-check-circle text-purple"></i> Nano, Micro & Macro Creators</li>
+                            <li><i class="fas fa-check-circle text-purple"></i> Celebrity Profiles</li>
+                            <li><i class="fas fa-check-circle text-purple"></i> Exclusive Creators managed by One X Media</li>
+                        </ul>
+                        <p style="font-size: 14px; margin-top: 10px; color: #666;"><strong>Niches:</strong> Finance, Tech, Fashion, Education, Fitness, Lifestyle, Local Businesses & Startups.</p>
+                    </div>
+                    <div class="col-half">
+                        <img src="https://images.unsplash.com/photo-1531545514256-b1400bc00f31?auto=format&fit=crop&w=600&q=80" class="styled-img" alt="Pan India Network">
+                    </div>
+                </div>
+    
+                <div style="background: #f9f9ff; padding: 30px; border-radius: 10px; border-left: 5px solid var(--brand-purple); margin-bottom: 40px;">
+                    <h3 style="margin-bottom: 15px;">Why OneX Media for Influencer Marketing?</h3>
+                    <p style="font-style: italic; margin-bottom: 20px;">"Because choosing the right creator is more important than choosing a famous one."</p>
+                    
+                    <h4 style="font-size: 18px;">Our Expert Strategy Includes:</h4>
+                    <div class="grid-2" style="gap: 20px; margin-top: 15px;">
+                        <ul class="check-list">
+                            <li><i class="fas fa-bullseye text-orange"></i> Define Campaign Objective (Reach, Sales, Leads)</li>
+                            <li><i class="fas fa-map-marker-alt text-orange"></i> Target Audience & Location Targeting</li>
+                        </ul>
+                        <ul class="check-list">
+                            <li><i class="fas fa-layer-group text-orange"></i> Platform Selection (Instagram / YouTube)</li>
+                            <li><i class="fas fa-chart-line text-orange"></i> Data-Driven Performance Planning</li>
+                        </ul>
+                    </div>
+                </div>
+    
+                <div class="row-flex" style="margin-bottom: 50px;">
+                    <div class="col-half">
+                        <h4 class="text-purple">Exclusive Creators Management</h4>
+                        <p>We manage a set of exclusive creators directly, which guarantees:</p>
+                        <ul class="check-list">
+                            <li>Faster execution</li>
+                            <li>Better pricing</li>
+                            <li>Controlled quality</li>
+                            <li>Higher trust & authenticity</li>
+                        </ul>
+                    </div>
+                    <div class="col-half">
+                        <h4 class="text-purple">Content Creation Strategy</h4>
+                        <p>We guide creators to produce content that converts:</p>
+                        <ul class="check-list">
+                            <li>Natural & relatable storytelling</li>
+                            <li>Honest reviews & experiences</li>
+                            <li>High-converting Reels & Shorts</li>
+                        </ul>
+                        <p style="margin-top:10px; font-weight: 500;">Because people trust creators who feel genuine, not scripted.</p>
+                    </div>
+                </div>
+    
+            <div class="creator-showcase" style="margin-bottom: 50px;">
+    <h3 class="text-center text-orange" style="margin-bottom: 30px;">🎥 Creator Showcase</h3>
+   <div class="grid-3" style="grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 15px;">
+
+    <div style="aspect-ratio: 9/16; background: #000; border-radius: 10px; overflow: hidden; position: relative;">
+        <video 
+            src="v1.mp4" 
+            autoplay 
+            muted 
+            loop 
+            playsinline
+            onmouseover="this.muted=false;" 
+            onmouseout="this.muted=true;"
+            style="width:100%; height:100%; object-fit: cover;">
+        </video>
+        <div style="position: absolute; bottom: 10px; left: 10px; color: white; pointer-events: none;">
+            <span style="font-size: 12px; background: red; padding: 2px 5px; border-radius: 3px;">Tech Review</span>
+            <h5 style="margin: 5px 0 0;">Tech</h5>
+        </div>
+    </div>
+
+    <div style="aspect-ratio: 9/16; background: #000; border-radius: 10px; overflow: hidden; position: relative;">
+        <video 
+            src="Video-138.mp4" 
+            autoplay 
+            muted 
+            loop 
+            playsinline
+            onmouseover="this.muted=false;" 
+            onmouseout="this.muted=true;"
+            style="width:100%; height:100%; object-fit: cover;">
+        </video>
+        <div style="position: absolute; bottom: 10px; left: 10px; color: white; pointer-events: none;">
+            <span style="font-size: 12px; background: #E1306C; padding: 2px 5px; border-radius: 3px;">Fashion</span>
+            <h5 style="margin: 5px 0 0;">Style Icon</h5>
+        </div>
+    </div>
+
+    <div style="aspect-ratio: 9/16; background: #000; border-radius: 10px; overflow: hidden; position: relative;">
+        <video 
+            src="Video-488.mp4" 
+            autoplay 
+            muted 
+            loop 
+            playsinline
+            onmouseover="this.muted=false;" 
+            onmouseout="this.muted=true;"
+            style="width:100%; height:100%; object-fit: cover;">
+        </video>
+        <div style="position: absolute; bottom: 10px; left: 10px; color: white; pointer-events: none;">
+            <span style="font-size: 12px; background: #4267B2; padding: 2px 5px; border-radius: 3px;">Tech</span>
+            <h5 style="margin: 5px 0 0;">Finds</h5>
+        </div>
+    </div>
+
+    <div style="aspect-ratio: 9/16; background: #000; border-radius: 10px; overflow: hidden; position: relative;">
+        <video 
+            src="Video-910.mp4" 
+            autoplay 
+            muted 
+            loop 
+            playsinline
+            onmouseover="this.muted=false;" 
+            onmouseout="this.muted=true;"
+            style="width:100%; height:100%; object-fit: cover;">
+        </video>
+        <div style="position: absolute; bottom: 10px; left: 10px; color: white; pointer-events: none;">
+            <span style="font-size: 12px; background: #4267B2; padding: 2px 5px; border-radius: 3px;">Vlog</span>
+            <h5 style="margin: 5px 0 0;">Video Finds</h5>
+        </div>
+    </div>
+
+</div>
+    <p style="text-align: center; margin-top: 15px; font-size: 14px; color: #777;">Real campaigns delivering real engagement.</p>
+</div>
+                <div class="pricing-card" style="background: linear-gradient(135deg, #2c3e50 0%, #4ca1af 100%); padding: 30px; border-radius: 15px; color: white; text-align: center; margin-bottom: 30px;">
+                    <h3 style="color: white; margin-bottom: 20px;">Transparent & Flexible Pricing</h3>
+                    <div class="row-flex" style="justify-content: center; gap: 40px;">
+                        <div style="text-align: center;">
+                            <h4 style="color: #ffecd2;">Influencer Campaigns</h4>
+                            <p style="font-size: 24px; font-weight: bold; margin: 10px 0;">Starting ₹5,000*</p>
+                            <p style="font-size: 12px; opacity: 0.8;">Cost varies by creator type & platform</p>
+                        </div>
+                        <div style="width: 1px; background: rgba(255,255,255,0.3); height: 80px;" class="hide-mobile"></div>
+                        <div style="text-align: center;">
+                            <h4 style="color: #ffecd2;">Content Creation</h4>
+                            <p style="font-size: 24px; font-weight: bold; margin: 10px 0;">Starting ₹3,000*</p>
+                            <p style="font-size: 12px; opacity: 0.8;">Reels, Shorts & Branded Videos</p>
+                        </div>
+                    </div>
+                </div>
+    
+                <div style="text-align: center;">
+                    <h3 style="margin-bottom: 15px;">Ready to Go Viral?</h3>
+                    <p>Let OneX Media design an influencer campaign that truly works.</p>
+                    <div style="margin-top: 20px; display: flex; gap: 15px; justify-content: center; flex-wrap: wrap;">
+                        <button class="btn btn-primary" onclick="showPage('contact')">Start Your Campaign</button>
+                        <a href="https://wa.me/+917880903718" class="btn" style="background: #25D366; color: white; border: none;">WhatsApp for Creators List</a>
+                    </div>
+                </div>
+    
+            </div>
+    
+            <div class="sidebar glass-card">
+                <div class="sidebar-title">All Services</div>
+                <a class="sidebar-link active" onclick="showPage('service-seo')">Influencer Marketing</a>
+                <a class="sidebar-link" onclick="showPage('service-smm')">Social Media</a>
+                <a class="sidebar-link" onclick="showPage('service-ppc')">PPC Ads</a>
+                <a class="sidebar-link" onclick="showPage('service-web')">Web Development</a>
+                <a class="sidebar-link" onclick="showPage('service-graphic')">Graphic Design</a>
+                <a class="sidebar-link" onclick="showPage('service-video')">Video Editing</a>
+            </div>
+        </section>
+    </div>
+
+<div id="service-smm" class="page-section hidden-section">
+    <div class="page-header" style="background-image: url('https://images.unsplash.com/photo-1611162617474-5b21e879e113?auto=format&fit=crop&w=1920&q=80'); background-size: cover; background-position: center;">
+        <div class="header-overlay"></div>
+        <div class="container header-content" data-aos="fade-up">
+            <h1>Social Media Marketing Services</h1>
+            <p>We Don’t Just Manage Social Media — We Build Brands People Trust</p>
+        </div>
+    </div>
+
+    <section class="section-padding container sidebar-layout">
+        <div class="content-area text-content" data-aos="fade-up">
+            <h2 class="text-purple">Building Brands People Trust</h2>
+            <p>In today’s digital world, your brand is judged in seconds. We help businesses create a powerful social media presence that builds trust, drives engagement, and converts attention into revenue.</p>
+            <p>Social media is not about posting daily. It’s about showing the right message to the right audience at the right time.</p>
+
+            <div class="row-flex" style="gap: 30px; margin-top: 30px; align-items: stretch;">
+                <div class="col-half" style="background: #fff5f5; padding: 25px; border-radius: 10px; border-left: 4px solid #ff4d4d;">
+                    <h4 style="color: #ff4d4d; margin-bottom: 15px;">❌ Why Most Brands Fail</h4>
+                    <ul class="check-list" style="font-size: 15px;">
+                        <li>Random posting without strategy</li>
+                        <li>No defined brand voice</li>
+                        <li>Low engagement & fake followers</li>
+                        <li>Followers but no business inquiries</li>
+                    </ul>
+                </div>
+                <div class="col-half" style="background: #f0fff4; padding: 25px; border-radius: 10px; border-left: 4px solid #25d366;">
+                    <h4 style="color: #0c9640; margin-bottom: 15px;">✅ With One X Media, You Get:</h4>
+                    <ul class="check-list" style="font-size: 15px;">
+                        <li><i class="fas fa-check text-green"></i> Clear content direction</li>
+                        <li><i class="fas fa-check text-green"></i> Consistent brand positioning</li>
+                        <li><i class="fas fa-check text-green"></i> High-engagement creatives</li>
+                        <li><i class="fas fa-check text-green"></i> Measurable business growth</li>
+                    </ul>
+                </div>
+            </div>
+
+            <h3 class="mt-20 text-orange">What We Do (Our Core Services)</h3>
+            <div class="grid-2" style="gap: 20px; margin-top: 20px;">
+                <div class="service-box">
+                    <img src="https://cdn-icons-png.flaticon.com/512/1584/1584892.png" alt="Strategy">
+                    <h4>Strategy First</h4>
+                    <p style="font-size: 14px;">We design a custom social media roadmap based on your industry and goals.</p>
+                </div>
+                <div class="service-box">
+                    <img src="https://cdn-icons-png.flaticon.com/512/2920/2920329.png" alt="Content">
+                    <h4>Viral Content</h4>
+                    <p style="font-size: 14px;">Scroll-stopping reels and creatives that make people engage.</p>
+                </div>
+                <div class="service-box">
+                    <img src="https://cdn-icons-png.flaticon.com/512/1651/1651639.png" alt="Community">
+                    <h4>Engagement</h4>
+                    <p style="font-size: 14px;">Professional community management to build real relationships.</p>
+                </div>
+                <div class="service-box">
+                    <img src="https://cdn-icons-png.flaticon.com/512/2782/2782058.png" alt="Analytics">
+                    <h4>Data Tracking</h4>
+                    <p style="font-size: 14px;">Monthly insights focused on growth, leads, and ROI.</p>
+                </div>
+            </div>
+
+            <div style="margin-top: 40px; background: #f9f9ff; padding: 30px; border-radius: 10px; text-align: center;">
+                <h3 style="margin-bottom: 20px;">Platforms We Specialize In</h3>
+                <div style="display: flex; justify-content: center; gap: 15px; flex-wrap: wrap;">
+                    <span class="platform-tag"><i class="fab fa-instagram" style="color: #E1306C;"></i> Instagram</span>
+                    <span class="platform-tag"><i class="fab fa-facebook" style="color: #4267B2;"></i> Facebook</span>
+                    <span class="platform-tag"><i class="fab fa-linkedin" style="color: #0077b5;"></i> LinkedIn</span>
+                    <span class="platform-tag"><i class="fab fa-youtube" style="color: #FF0000;"></i> YouTube</span>
+                    <span class="platform-tag"><i class="fab fa-twitter" style="color: #1DA1F2;"></i> Twitter</span>
+                </div>
+                <p style="margin-top: 15px; font-size: 14px; color: #666;">Different platforms. Different audience. Different strategy.</p>
+            </div>
+
+            <div class="row-flex" style="margin-top: 40px; align-items: center; gap: 30px;">
+                <div class="col-half">
+                     <h3 class="mt-20">Why One X Media?</h3>
+                    <p>Most agencies focus on posting content. <strong>We focus on building perception.</strong> We don’t chase trends blindly — we build long-term digital authority for your brand.</p>
+                    <ul class="check-list">
+                        <li><i class="fas fa-check-circle text-purple"></i> Business-oriented strategy</li>
+                        <li><i class="fas fa-check-circle text-purple"></i> Emotion-driven storytelling</li>
+                        <li><i class="fas fa-check-circle text-purple"></i> Transparent reporting</li>
+                    </ul>
+                </div>
+                <div class="col-half side-image-container">
+                    <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=600&q=80" alt="Team Planning" style="border-radius: 10px;">
+                </div>
+            </div>
+
+            <div style="margin-top: 30px;">
+                <h4 style="margin-bottom: 15px;">Who Is This For?</h4>
+                <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+                    <span class="platform-tag">✔ Local Businesses</span>
+                    <span class="platform-tag">✔ Growing Brands</span>
+                    <span class="platform-tag">✔ Startups</span>
+                    <span class="platform-tag">✔ Coaches</span>
+                </div>
+            </div>
+
+            <div class="cta-box text-center" style="margin-top: 40px; padding: 30px; background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%); color: white; border-radius: 10px; box-shadow: 0 10px 20px rgba(37, 117, 252, 0.2);">
+                <h3 style="color: white;">Ready to Turn Your Social Media into a Lead Machine?</h3>
+                <p style="color: rgba(255,255,255,0.9); margin-bottom: 25px;">Let One X Media build a social presence that reflects credibility, confidence, and growth.</p>
+                <div style="display: flex; justify-content: center; gap: 15px; flex-wrap: wrap;">
+                    <button class="btn-white" onclick="showPage('contact')">Book Free Strategy Call</button>
+                    <a href="https://wa.me/+917880903718" class="btn" style="background: #25D366; border: none; color: white;">WhatsApp Us Now</a>
+                </div>
+                <p style="margin-top: 15px; font-size: 14px; opacity: 0.8;">Plans start from ₹8,000/month</p>
+            </div>
+            
+        </div>
+
+        <div class="sidebar glass-card">
+            <div class="sidebar-title">All Services</div>
+            <a class="sidebar-link" onclick="showPage('service-seo')">Influencer Marketing</a>
+            <a class="sidebar-link active" onclick="showPage('service-smm')">Social Media</a>
+            <a class="sidebar-link" onclick="showPage('service-ppc')">PPC Ads</a>
+            <a class="sidebar-link" onclick="showPage('service-web')">Web Development</a>
+            <a class="sidebar-link" onclick="showPage('service-graphic')">Graphic Design</a>
+            <a class="sidebar-link" onclick="showPage('service-video')">Video Editing</a>
+        </div>
+    </section>
+</div>
+
+<div id="service-ppc" class="page-section hidden-section">
+   <div class="page-header ppc-bg" style="background-image: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1920&q=80'); background-size: cover; background-position: center;">
+    <div class="header-overlay"></div>
+    <div class="container header-content" data-aos="fade-up">
+        <h1>PPC Ads & Performance Marketing</h1>
+        <p>Pay for Clicks. Earn Real Conversions.</p>
+    </div>
+</div>
+
+    <section class="section-padding container sidebar-layout">
+        <div class="content-area text-content" data-aos="fade-up">
+            
+            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80" class="styled-img mb-30" alt="Performance Marketing">
+            
+            <h2 class="text-purple">Result-Driven Paid Advertising (Not Just Boosting)</h2>
+            <p>At <strong>One X Media</strong>, we don’t just run ads — we run profitable campaigns designed to generate leads, sales, and real business growth. Most agencies just boost posts; we create data-driven PPC strategies that focus on ROI, conversions, and scalability.</p>
+            
+            <div style="background: #f0fff4; padding: 20px; border-radius: 8px; border-left: 4px solid #25d366; margin: 20px 0;">
+                <h4 style="color: #0c9640; margin-bottom: 10px;">🧠 Strategy First, Ads Second</h4>
+                <p style="font-size: 14px;">Before running any ad, our team understands your business model, target audience, pricing, and goals. <strong>Because ads without strategy = money waste.</strong></p>
+            </div>
+
+            <h3 class="mt-20 text-orange">Platforms We Run PPC Ads On</h3>
+            <div class="grid-2" style="gap: 20px; margin-top: 15px;">
+                <div class="service-box">
+                    <img src="https://cdn-icons-png.flaticon.com/512/2875/2875404.png" alt="Google Ads">
+                    <h4>Google Ads</h4>
+                    <p style="font-size: 13px;">Search, Display, YouTube & Local Service Ads.</p>
+                </div>
+                <div class="service-box">
+                    <img src="https://cdn-icons-png.flaticon.com/512/124/124010.png" alt="Meta Ads">
+                    <h4>Meta Ads</h4>
+                    <p style="font-size: 13px;">Lead Gen, Sales, Conversion & Remarketing on FB & Insta.</p>
+                </div>
+            </div>
+
+            <h3 class="mt-20">What We Optimize For</h3>
+            <ul class="check-list">
+                <li><i class="fas fa-check-circle text-purple"></i> <strong>Targeting:</strong> Reaching the exact right audience.</li>
+                <li><i class="fas fa-check-circle text-purple"></i> <strong>Creatives:</strong> High-converting images and videos.</li>
+                <li><i class="fas fa-check-circle text-purple"></i> <strong>A/B Testing:</strong> Constant testing to improve ROI.</li>
+                <li><i class="fas fa-check-circle text-purple"></i> <strong>Performance:</strong> We focus on results, not vanity metrics.</li>
+            </ul>
+
+            <h3 class="mt-20">Our 6-Step PPC Process</h3>
+            <ol style="margin-left: 20px; margin-top: 10px; line-height: 1.8;">
+                <li>Business & competitor analysis</li>
+                <li>Funnel & audience planning</li>
+                <li>Ad creative & copy creation</li>
+                <li>Campaign setup & launch</li>
+                <li>Daily monitoring & optimization</li>
+                <li>Performance reports & scaling</li>
+            </ol>
+
+            <div style="border: 2px dashed #f6ad55; padding: 25px; border-radius: 10px; text-align: center; margin: 30px 0; background: #fffaf0;">
+                <h4 style="margin-bottom: 10px; color: #d97706;">🔥 Starting PPC Management Package</h4>
+                <p style="font-size: 28px; font-weight: bold; color: var(--brand-orange); margin: 10px 0;">₹5,000 / month*</p>
+                <p style="font-size: 13px; color: #666; margin-bottom: 15px;">Includes Setup, Targeting, Creatives, Tracking & Reporting.</p>
+                <p style="font-size: 12px; font-style: italic;">(Ad budget is separate & fully controlled by you)</p>
+            </div>
+
+            <p><strong>Retargeting = Extra Conversions.</strong> We run remarketing ads to target website visitors and past leads because most people don't convert on the first visit.</p>
+
+            <div style="text-align: center; margin-top: 30px;">
+                <button class="btn btn-primary" onclick="showPage('contact')">Start Paid Ads Today</button>
+                <p style="margin-top: 10px; font-size: 14px;"><a href="#" onclick="showPage('contact')" style="color: var(--brand-purple);">👉 Get a Free PPC Audit</a></p>
+            </div>
+        </div>
+
+        <div class="sidebar glass-card">
+            <div class="sidebar-title">All Services</div>
+            <a class="sidebar-link" onclick="showPage('service-seo')">Influencer Marketing</a>
+            <a class="sidebar-link" onclick="showPage('service-smm')">Social Media</a>
+            <a class="sidebar-link active" onclick="showPage('service-ppc')">PPC Ads</a>
+            <a class="sidebar-link" onclick="showPage('service-web')">Web Development</a>
+            <a class="sidebar-link" onclick="showPage('service-graphic')">Graphic Design</a>
+            <a class="sidebar-link" onclick="showPage('service-video')">Video Editing</a>
+        </div>
+    </section>
+</div>
+
+<div id="service-web" class="page-section hidden-section">
+  <div class="page-header web-bg" style="background-image: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1920&q=80'); background-size: cover; background-position: center;">
+    <div class="header-overlay"></div>
+    <div class="container header-content" data-aos="fade-up">
+        <h1>Website Development Services</h1>
+        <p>From Idea to Launch — We Build Websites That Work</p>
+    </div>
+</div>
+
+    <section class="section-padding container sidebar-layout">
+        <div class="content-area text-content" data-aos="fade-up">
+            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=80" class="styled-img mb-30" alt="Web Development Code">
+            
+            <h2 class="text-purple">We Build Digital Assets, Not Just Websites</h2>
+            <p>At <strong>One X Media</strong>, we design and develop websites that don’t just look good — they load fast, rank better, and convert visitors into customers. We take care of everything, from planning to final launch — so you can focus on your business.</p>
+            
+            <div style="background: #eef2ff; padding: 20px; border-radius: 8px; border-left: 4px solid #6366f1; margin: 20px 0;">
+                <h4 style="color: #4338ca; margin-bottom: 10px;">🚀 A-to-Z Website Development</h4>
+                <p style="font-size: 14px;">Planning • UI/UX Design • Development • Content • Testing • Launch. <strong>One team. One process. Zero hassle.</strong></p>
+            </div>
+
+            <h3 class="mt-20 text-orange">Types of Websites We Develop</h3>
+            <div class="grid-2" style="gap: 20px; margin-top: 15px;">
+                <div>
+                    <h4 style="font-size: 18px; color: #333;">💻 Custom Coding</h4>
+                    <p style="font-size: 13px;">Fully custom, high-performance, unique design & functionality.</p>
+                </div>
+                <div>
+                    <h4 style="font-size: 18px; color: #333;">🧩 WordPress</h4>
+                    <p style="font-size: 13px;">Business, portfolio & blog websites that are easy to manage.</p>
+                </div>
+                <div style="grid-column: 1 / -1;">
+                    <h4 style="font-size: 18px; color: #333;">🛒 Shopify Ecommerce</h4>
+                    <p style="font-size: 13px;">Secure online stores with product management and payment integration.</p>
+                </div>
+            </div>
+
+            <h3 class="mt-20">SEO-Friendly & Optimized from Day One</h3>
+            <p>Every website we build includes SEO-friendly structure, clean code, optimized images, and fast page speed so your website is ready to rank on Google.</p>
+
+            <div style="border: 2px solid #25d366; padding: 25px; border-radius: 10px; text-align: center; margin: 30px 0; background: #f0fff4; box-shadow: 0 5px 15px rgba(37, 211, 102, 0.1);">
+                <h4 style="margin-bottom: 10px; color: #059669;">🔥 Special Offer: Starting Website Package</h4>
+                <p style="font-size: 32px; font-weight: 900; color: #059669; margin: 10px 0;">₹3,000 only*</p>
+                <div style="text-align: left; display: inline-block; margin-top: 10px;">
+                    <ul class="check-list" style="margin: 0; font-size: 14px;">
+                        <li>✔ 1-Year Domain & Hosting</li>
+                        <li>✔ Fully Responsive & SEO-Friendly</li>
+                        <li>✔ Basic Pages (Home, About, Services, Contact)</li>
+                    </ul>
+                </div>
+                <p style="font-size: 12px; margin-top: 15px; color: #666;">Perfect for startups, local businesses & professionals.</p>
+            </div>
+
+            <h3 class="mt-20">Our Process</h3>
+            <ol style="margin-left: 20px; margin-top: 10px; line-height: 1.8;">
+                <li>Requirement & business analysis</li>
+                <li>Design & layout planning</li>
+                <li>Development & integration</li>
+                <li>Testing & optimization</li>
+                <li>Website launch & handover</li>
+            </ol>
+
+            <div style="text-align: center; margin-top: 30px;">
+                <button class="btn btn-primary" onclick="showPage('contact')">Start Your Website Today</button>
+            </div>
+        </div>
+
+        <div class="sidebar glass-card">
+            <div class="sidebar-title">All Services</div>
+            <a class="sidebar-link" onclick="showPage('service-seo')">Influencer Marketing</a>
+            <a class="sidebar-link" onclick="showPage('service-smm')">Social Media</a>
+            <a class="sidebar-link" onclick="showPage('service-ppc')">PPC Ads</a>
+            <a class="sidebar-link active" onclick="showPage('service-web')">Web Development</a>
+            <a class="sidebar-link" onclick="showPage('service-graphic')">Graphic Design</a>
+            <a class="sidebar-link" onclick="showPage('service-video')">Video Editing</a>
+        </div>
+    </section>
+</div>
+
+<div id="service-graphic" class="page-section hidden-section">
+    <div class="page-header graphic-bg" style="background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=1920&q=80'); background-size: cover; background-position: center;">
+        <div class="header-overlay"></div>
+        <div class="container header-content" data-aos="fade-up">
+            <h1>Graphic Design Services</h1>
+            <p style="font-size: 18px; letter-spacing: 0.5px; opacity: 0.9;">Designs That Speak. Visuals That Sell.</p>
+        </div>
+    </div>
+
+    <section class="section-padding container sidebar-layout">
+        <div class="content-area text-content" data-aos="fade-up">
+
+            <div class="interactive-hero-box" style="background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%); border: 1px solid #eee; position: relative; overflow: hidden; min-height: 350px; display: flex; align-items: center; justify-content: center;">
+    
+    <div class="float-obj obj-badge" style="background: #2d3748; color: #fff; font-size: 12px; letter-spacing: 1px; padding: 8px 16px; border-radius: 20px; position: absolute; top: 20px; left: 20px; z-index: 5; box-shadow: 0 5px 15px rgba(0,0,0,0.2);">
+        PREMIUM QUALITY
+    </div>
+
+    <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=800&q=80" 
+         class="float-obj obj-laptop" 
+         alt="Creative Abstract Design" 
+         style="width: 55%; border-radius: 15px; box-shadow: 0 25px 50px rgba(0,0,0,0.15); z-index: 1;">
+
+    <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=400&q=80" 
+         class="float-obj obj-mobile" 
+         alt="Design Palette" 
+         style="width: 22%; border-radius: 12px; position: absolute; bottom: 40px; right: 15%; box-shadow: 0 15px 35px rgba(0,0,0,0.2); z-index: 2; border: 4px solid white;">
+</div>
+
+            <div style="margin: 40px 0;">
+                <h2 class="text-purple" style="font-weight: 700;">We Build Visual Identities, Not Just Graphics</h2>
+                <p style="font-size: 16px; line-height: 1.7; color: #555;">
+                    At <strong>OneX Media</strong>, we don’t just design graphics — we build visual identities that attract attention, build trust, and drive action. Your design is your brand’s first impression.
+                </p>
+            </div>
+
+            <div class="row-flex" style="gap: 20px; align-items: stretch; margin-bottom: 40px;">
+                <div style="flex: 1; padding: 25px; background: #fff; border: 1px solid #eee; border-radius: 8px; box-shadow: 0 5px 15px rgba(0,0,0,0.03);">
+                    <h4 style="color: #333; margin-bottom: 15px; border-bottom: 2px solid var(--brand-orange); display: inline-block; padding-bottom: 5px;">🚀 Why Design Matters?</h4>
+                    <p style="font-size: 14px; margin-bottom: 15px; font-style: italic; color: #666;">"Because people see before they read."</p>
+                    <ul class="check-list" style="margin: 0; font-size: 14px; color: #444;">
+                        <li style="margin-bottom: 8px;"><i class="fas fa-check-circle text-purple"></i> Stand out in crowded feeds</li>
+                        <li style="margin-bottom: 8px;"><i class="fas fa-check-circle text-purple"></i> Look professional & trustworthy</li>
+                        <li style="margin-bottom: 8px;"><i class="fas fa-check-circle text-purple"></i> Communicate instantly</li>
+                        <li><i class="fas fa-check-circle text-purple"></i> Increase conversions</li>
+                    </ul>
+                </div>
+                <div style="flex: 1; padding: 25px; background: #f8f9fa; border-radius: 8px; border-left: 4px solid var(--brand-purple);">
+                    <h4 style="color: #333; margin-bottom: 15px;">🧠 Our Philosophy</h4>
+                    <p style="font-weight: 600; color: var(--brand-purple); margin-bottom: 10px;">Strategy + Creativity = High-Impact Design</p>
+                    <p style="font-size: 14px; color: #555;">Before designing, we analyze your brand identity, target audience, and business goals. Every pixel has a purpose.</p>
+                </div>
+            </div>
+
+            <h3 class="mt-20 text-orange" style="position: relative; padding-left: 15px; border-left: 4px solid var(--brand-orange);">What We Design</h3>
+            <p style="margin-bottom: 25px; font-size: 14px; color: #777;">Hover over the cards to explore our core design services.</p>
+
+            <div class="interactive-grid">
+                <div class="img-card">
+                    <div class="img-bg" style="background-image: url('https://images.unsplash.com/photo-1611162617474-5b21e879e113?auto=format&fit=crop&w=600&q=80');"></div>
+                    <div class="img-overlay">
+                        <h4>📱 Social Media</h4>
+                        <p>Instagram carousels, Facebook posts, promotional creatives & storytelling visuals that drive engagement.</p>
+                    </div>
+                </div>
+
+                <div class="img-card">
+                    <div class="img-bg" style="background-image: url('https://images.unsplash.com/photo-1634942537034-2531766767d1?auto=format&fit=crop&w=600&q=80');"></div>
+                    <div class="img-overlay">
+                        <h4>🏷️ Brand Identity</h4>
+                        <p>Logo design, color palettes, typography, and complete visual branding guidelines.</p>
+                    </div>
+                </div>
+
+                <div class="img-card">
+                    <div class="img-bg" style="background-image: url('https://images.unsplash.com/photo-1557838923-2985c318be48?auto=format&fit=crop&w=600&q=80');"></div>
+                    <div class="img-overlay">
+                        <h4>📢 Marketing Ads</h4>
+                        <p>High-conversion ad banners, YouTube thumbnails, and posters optimized for clicks.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div style="margin-top: 50px; border-top: 1px solid #eee; padding-top: 40px;">
+                <h3 class="text-center" style="margin-bottom: 10px;">🎨 Creative Design Showcase</h3>
+                <p class="text-center" style="margin-bottom: 30px; font-size: 15px; color: #666;">Let our work speak for itself.</p>
+                
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 15px;">
+                    <div style="height: 200px; border-radius: 8px; background-image: url('https://images.unsplash.com/photo-1600607686527-6fb886090705?auto=format&fit=crop&w=600&q=80'); background-size: cover; background-position: center; position: relative; overflow: hidden; transition: transform 0.3s ease;" onmouseover="this.style.transform='scale(1.02)'" onmouseout="this.style.transform='scale(1)'">
+                        <div style="position: absolute; bottom: 0; left: 0; width: 100%; padding: 10px; background: rgba(0,0,0,0.7); color: white; font-size: 13px;">Minimalist Branding</div>
+                    </div>
+                    <div style="height: 200px; border-radius: 8px; background-image: url('https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=600&q=80'); background-size: cover; background-position: center; position: relative; overflow: hidden; transition: transform 0.3s ease;" onmouseover="this.style.transform='scale(1.02)'" onmouseout="this.style.transform='scale(1)'">
+                         <div style="position: absolute; bottom: 0; left: 0; width: 100%; padding: 10px; background: rgba(0,0,0,0.7); color: white; font-size: 13px;">Social Media Creative</div>
+                    </div>
+                </div>
+                
+                <div class="row-flex" style="margin-top: 30px; background: #f9f9f9; padding: 20px; border-radius: 8px; align-items: flex-start;">
+                    <div class="col-half">
+                        <h5 style="color: var(--brand-purple); margin-bottom: 10px;">✨ The OneX Difference</h5>
+                        <ul class="check-list" style="font-size: 13px;">
+                            <li>Clean, premium aesthetics</li>
+                            <li>Platform-specific layouts</li>
+                            <li>Trend-aware creative team</li>
+                        </ul>
+                    </div>
+                    <div class="col-half">
+                        <h5 style="color: var(--brand-orange); margin-bottom: 10px;">📈 Growth Impact</h5>
+                        <ul class="check-list" style="font-size: 13px;">
+                            <li>Higher Engagement</li>
+                            <li>Strong Brand Recall</li>
+                            <li>Improved Ad ROI</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <h3 class="mt-20" style="margin-top: 50px;">🔁 Our Design Process</h3>
+            
+            <div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; text-align: center; border-bottom: 1px solid #ddd; padding-bottom: 30px; justify-content: space-between;">
+                <div style="flex: 1; min-width: 80px;">
+                    <h5 style="color: #333; margin-bottom: 5px;">01</h5>
+                    <p style="font-size: 12px;">Data</p>
+                </div>
+                <div style="flex: 1; min-width: 80px;">
+                    <h5 style="color: #333; margin-bottom: 5px;">02</h5>
+                    <p style="font-size: 12px;">Concept</p>
+                </div>
+                <div style="flex: 1; min-width: 80px;">
+                    <h5 style="color: #333; margin-bottom: 5px;">03</h5>
+                    <p style="font-size: 12px;">Create</p>
+                </div>
+                <div style="flex: 1; min-width: 80px;">
+                    <h5 style="color: #333; margin-bottom: 5px;">04</h5>
+                    <p style="font-size: 12px;">Refine</p>
+                </div>
+                <div style="flex: 1; min-width: 80px;">
+                    <h5 style="color: var(--brand-purple); margin-bottom: 5px;">05</h5>
+                    <p style="font-size: 12px;">Deliver</p>
+                </div>
+            </div>
+
+            <div style="background: linear-gradient(to right, #2d3748, #1a202c); color: white; padding: 30px; border-radius: 12px; margin-top: 40px; text-align: center; position: relative; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.2);">
+                <div style="position: relative; z-index: 2;">
+                    <h4 style="color: #a0aec0; text-transform: uppercase; font-size: 12px; letter-spacing: 2px;">Flexible Pricing</h4>
+                    <h3 style="color: white; margin: 10px 0;">Graphic Design Packages</h3>
+                    <p style="font-size: 32px; font-weight: 700; color: #4fd1c5; margin-bottom: 10px;">From ₹3,000 <span style="font-size: 16px; color: #a0aec0; font-weight: 400;">/ month*</span></p>
+                    <p style="font-size: 14px; color: #cbd5e0; margin-bottom: 20px;">Includes concept, design, and revisions. Custom plans for brands & creators.</p>
+                    <button class="btn" style="background: #4fd1c5; color: #1a202c; border: none; font-weight: 600;" onclick="showPage('contact')">Get a Quote</button>
+                </div>
+            </div>
+
+            <div style="text-align: center; margin-top: 40px;">
+                <p style="margin-bottom: 15px; font-weight: 500;">Ready to Upgrade Your Brand’s Visual Identity?</p>
+                <div style="display: flex; gap: 15px; justify-content: center; flex-wrap: wrap;">
+                    <button class="btn-outline" onclick="showPage('contact')">Talk to Creative Team</button>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="sidebar glass-card">
+            <div class="sidebar-title">All Services</div>
+            <a class="sidebar-link" onclick="showPage('service-seo')">Influencer Marketing</a>
+            <a class="sidebar-link" onclick="showPage('service-smm')">Social Media</a>
+            <a class="sidebar-link" onclick="showPage('service-ppc')">PPC Ads</a>
+            <a class="sidebar-link" onclick="showPage('service-web')">Web Development</a>
+            <a class="sidebar-link active" onclick="showPage('service-graphic')">Graphic Design</a>
+            <a class="sidebar-link" onclick="showPage('service-video')">Video Editing</a>
+        </div>
+    </section>
+</div>
+<div id="service-video" class="page-section hidden-section">
+   <div class="page-header" style="background-image: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1535016120720-40c6874c3b1c?auto=format&fit=crop&w=1920&q=80'); background-size: cover; background-position: center;">
+    <div class="header-overlay"></div>
+    <div class="container header-content" data-aos="fade-up">
+        <h1>Video Editing Services</h1>
+        <p>Trends. Creativity. Storytelling. Impact.</p>
+    </div>
+    </div>
+
+    <section class="section-padding container sidebar-layout">
+        <div class="content-area text-content" data-aos="fade-up">
+
+    <div class="row-flex" style="align-items: center; margin-bottom: 50px;">
+        <div class="col-half">
+             <h2 class="text-purple" style="font-weight: 700; font-size: 32px;">We Don’t Just Edit – We Tell Stories</h2>
+            <p style="font-size: 18px; line-height: 1.6;">We craft engaging visual stories that capture attention, build trust, and drive action. In a world of endless scrolling, only well-edited videos survive.</p>
+            <div style="background: #fcf3f9; border-left: 4px solid #db2777; padding: 15px; margin-top: 20px; border-radius: 0 10px 10px 0;">
+                 <p style="font-style: italic; font-weight: 600; color: #be185d; margin: 0;">"At OneX Media, our editing is designed to hook viewers in the first 3 seconds and keep them watching till the end."</p>
+            </div>
+        </div>
+   <div class="col-half">
+    <video 
+        id="hoverVideo"
+        src="videosection1.mp4" 
+        autoplay 
+        loop 
+        muted 
+        playsinline
+        style="width: 90%; height: 350px; object-fit: fill; border-radius: 15px; box-shadow: 0 20px 40px rgba(0,0,0,0.2);">
+        Your browser does not support the video tag.
+    </video>
+    
+</div>
+
+<script>
+    const videoElement = document.getElementById('hoverVideo');
+
+    // MOUSE ENTER: Unmute
+    videoElement.addEventListener('mouseenter', () => {
+        videoElement.muted = false;
+    });
+
+    // MOUSE LEAVE: Mute
+    videoElement.addEventListener('mouseleave', () => {
+        videoElement.muted = true;
+    });
+</script>
+    </div>
+
+    <div class="row-flex" style="align-items: stretch; margin-bottom: 50px; gap: 30px;">
+        <div class="col-half" style="position: relative; border-radius: 15px; overflow: hidden; min-height: 300px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
+             <div style="position: absolute; top:0; left:0; width:100%; height:100%; background-image: linear-gradient(rgba(45, 55, 72, 0.9), rgba(45, 55, 72, 0.9)), url('https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=600&q=80'); background-size: cover; z-index: 1;"></div>
+             <div style="position: relative; z-index: 2; padding: 30px; color: white; height: 100%; display: flex; flex-direction: column; justify-content: center;">
+                <h3 style="color: #f6ad55; margin-bottom: 15px;"><i class="fas fa-cut"></i> Our Editing Approach</h3>
+                <p style="color: #e2e8f0;">Every edit is aligned with platform, audience, and purpose.</p>
+                <ul class="check-list" style="margin-top: 20px; color: #e2e8f0;">
+                    <li style="margin-bottom: 10px;"><i class="fas fa-fire text-orange"></i> Latest Instagram & YouTube trends</li>
+                    <li style="margin-bottom: 10px;"><i class="fas fa-mobile-alt text-orange"></i> Viral reel formats</li>
+                    <li><i class="fas fa-chart-line text-orange"></i> Retention-focused cuts</li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="col-half" style="position: relative; border-radius: 15px; overflow: hidden; min-height: 300px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
+            <div style="position: absolute; top:0; left:0; width:100%; height:100%; background-image: linear-gradient(rgba(219, 39, 119, 0.85), rgba(88, 28, 135, 0.85)), url('https://images.unsplash.com/photo-1611162616305-c69b3fa7fbe0?auto=format&fit=crop&w=600&q=80'); background-size: cover; z-index: 1;"></div>
+            <div style="position: relative; z-index: 2; padding: 30px; color: white; height: 100%; display: flex; flex-direction: column; justify-content: center; text-align: center;">
+                <i class="fas fa-play-circle" style="font-size: 50px; margin-bottom: 20px; color: #fce7f3;"></i>
+                <h3 style="color: #fff; margin-bottom: 15px;">Why Video Matters Today</h3>
+                <p style="font-size: 20px; font-weight: 700; color: #f6ad55;">"Attention is the new currency."</p>
+                <p style="margin-top: 15px; color: #e2e8f0;">Well-edited videos improve watch time, increase engagement, and ensure strong brand recall.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="grid-2" style="margin-bottom: 50px; gap: 30px;">
+        <div style="background: #fff; border-radius: 15px; overflow: hidden; box-shadow: 0 5px 20px rgba(0,0,0,0.05);">
+            <div style="height: 200px; background-image: url('https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=600&q=80'); background-size: cover; background-position: center;"></div>
+            <div style="padding: 25px;">
+                <h4 class="text-purple" style="font-size: 22px; margin-bottom: 15px;"><i class="fas fa-briefcase"></i> For Brands</h4>
+                <ul class="check-list">
+                    <li>Promotional videos & Ads</li>
+                    <li>Product showcases</li>
+                    <li>Corporate storytelling</li>
+                    <li>Testimonial videos</li>
+                </ul>
+            </div>
+        </div>
+        <div style="background: #fff; border-radius: 15px; overflow: hidden; box-shadow: 0 5px 20px rgba(0,0,0,0.05);">
+             <div style="height: 200px; background-image: url('https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=600&q=80'); background-size: cover; background-position: center;"></div>
+            <div style="padding: 25px;">
+                <h4 class="text-orange" style="font-size: 22px; margin-bottom: 15px;"><i class="fas fa-user-circle"></i> For Creators</h4>
+                <ul class="check-list">
+                    <li>Instagram Reels & TikToks</li>
+                    <li>YouTube Shorts & Vlogs</li>
+                    <li>Personal Branding</li>
+                    <li>Educational Content</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+   <div style="position: relative; border-radius: 20px; overflow: hidden; margin-bottom: 50px; padding: 60px 40px; box-shadow: 0 20px 50px rgba(0,0,0,0.4);">
+    
+    <div style="position: absolute; top:0; left:0; width:100%; height:100%; background-image: linear-gradient(135deg, rgba(15, 23, 42, 0.95), rgba(56, 12, 102, 0.9)), url('https://images.unsplash.com/photo-1535016120720-40c6874c3b1c?auto=format&fit=crop&w=1200&q=80'); background-size: cover; background-position: center; z-index: 1;"></div>
+    
+    <div style="position: relative; z-index: 2; color: white;">
+        
+        <div style="text-align: center; margin-bottom: 40px;">
+                <div style="display: inline-block; background: rgba(246, 173, 85, 0.2); color: #f6ad55; padding: 5px 15px; border-radius: 20px; font-size: 12px; font-weight: 700; margin-bottom: 10px; border: 1px solid rgba(246, 173, 85, 0.3);">PREMIUM EDITING</div>
+                <h3 style="color: #fff; font-size: 32px; font-weight: 700; margin-bottom: 10px;">✨ Advanced Editing Techniques</h3>
+                <p style="color: #cbd5e0; max-width: 600px; margin: 0 auto; font-size: 16px;">We go beyond basic cuts. We use industry-standard tools to give your footage a cinematic, high-retention look.</p>
+        </div>
+        
+       <div class="grid-2" style="gap: 30px;">
+    
+    <div class="white-card-tech">
+        <h4 style="margin-bottom: 20px; font-size: 20px;">
+            <i class="fas fa-video" style="color: #f6ad55; margin-right: 10px;"></i> Visuals & Pacing
+        </h4>
+        <ul class="check-list" style="list-style: none; padding: 0;">
+            <li style="margin-bottom: 12px; display: flex; align-items: center;">
+                <i class="fas fa-check-circle" style="color: #f6ad55; margin-right: 10px;"></i> Seamless Transitions
+            </li>
+            <li style="margin-bottom: 12px; display: flex; align-items: center;">
+                <i class="fas fa-check-circle" style="color: #f6ad55; margin-right: 10px;"></i> Cinematic Color Grading
+            </li>
+            <li style="margin-bottom: 12px; display: flex; align-items: center;">
+                <i class="fas fa-check-circle" style="color: #f6ad55; margin-right: 10px;"></i> Dynamic Motion Graphics
+            </li>
+            <li style="margin-bottom: 0; display: flex; align-items: center;">
+                <i class="fas fa-check-circle" style="color: #f6ad55; margin-right: 10px;"></i> High-Energy Pacing
+            </li>
+        </ul>
+    </div>
+
+    <div class="white-card-tech">
+        <h4 style="margin-bottom: 20px; font-size: 20px;">
+            <i class="fas fa-volume-up" style="color: #d53f8c; margin-right: 10px;"></i> Audio & Engagement
+        </h4>
+        <ul class="check-list" style="list-style: none; padding: 0;">
+            <li style="margin-bottom: 12px; display: flex; align-items: center;">
+                <i class="fas fa-check-circle" style="color: #d53f8c; margin-right: 10px;"></i> Sound Design & SFX
+            </li>
+            <li style="margin-bottom: 12px; display: flex; align-items: center;">
+                <i class="fas fa-check-circle" style="color: #d53f8c; margin-right: 10px;"></i> Animated Text / Captions
+            </li>
+            <li style="margin-bottom: 12px; display: flex; align-items: center;">
+                <i class="fas fa-check-circle" style="color: #d53f8c; margin-right: 10px;"></i> Storytelling Hooks (0-3s)
+            </li>
+            <li style="margin-bottom: 0; display: flex; align-items: center;">
+                <i class="fas fa-check-circle" style="color: #d53f8c; margin-right: 10px;"></i> Music Synchronization
+            </li>
+        </ul>
+    </div>
+
+</div>
+    </div>
+</div>
+    <h3 class="text-center" style="margin-bottom: 35px; font-size: 28px;">🔁 Our Production Process</h3>
+    <div style="display: flex; justify-content: space-between; text-align: center; gap: 20px; flex-wrap: wrap; margin-bottom: 50px; background: #fff; padding: 30px; border-radius: 15px; box-shadow: 0 5px 20px rgba(0,0,0,0.05);">
+        <div style="flex: 1; min-width: 120px;">
+            <div style="font-size: 24px; background: #f3e8ff; color: #9333ea; width: 70px; height: 70px; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 15px; box-shadow: 0 5px 15px rgba(147, 51, 234, 0.2);">
+                <i class="fas fa-lightbulb"></i>
+            </div>
+            <h5 style="margin-bottom: 5px;">1. Goal & Concept</h5>
+            <p style="font-size: 13px; color: #666;">Define objective & style.</p>
+        </div>
+        <div style="flex: 1; min-width: 120px;">
+             <div style="font-size: 24px; background: #fff7ed; color: #ea580c; width: 70px; height: 70px; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 15px; box-shadow: 0 5px 15px rgba(234, 88, 12, 0.2);">
+                <i class="fas fa-file-video"></i>
+            </div>
+             <h5 style="margin-bottom: 5px;">2. Raw Footage</h5>
+            <p style="font-size: 13px; color: #666;">Organize & select clips.</p>
+        </div>
+        <div style="flex: 1; min-width: 120px;">
+             <div style="font-size: 24px; background: #f0f9ff; color: #0284c7; width: 70px; height: 70px; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 15px; box-shadow: 0 5px 15px rgba(2, 132, 199, 0.2);">
+                <i class="fas fa-cut"></i>
+            </div>
+             <h5 style="margin-bottom: 5px;">3. Edit & Hook</h5>
+            <p style="font-size: 13px; color: #666;">Drafting the story.</p>
+        </div>
+        <div style="flex: 1; min-width: 120px;">
+             <div style="font-size: 24px; background: #fdf2f8; color: #db2777; width: 70px; height: 70px; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 15px; box-shadow: 0 5px 15px rgba(219, 39, 119, 0.2);">
+                <i class="fas fa-magic"></i>
+            </div>
+             <h5 style="margin-bottom: 5px;">4. Polish & FX</h5>
+            <p style="font-size: 13px; color: #666;">Color, sound & graphics.</p>
+        </div>
+        <div style="flex: 1; min-width: 120px;">
+            <div style="font-size: 24px; background: #d1fae5; color: #059669; width: 70px; height: 70px; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 15px; box-shadow: 0 5px 15px rgba(5, 150, 105, 0.2);">
+                <i class="fas fa-rocket"></i>
+            </div>
+            <h5 style="margin-bottom: 5px;">5. Final Delivery</h5>
+            <p style="font-size: 13px; color: #e7e2e2;">Ready to publish.</p>
+        </div>
+    </div>
+
+    <div style="background: linear-gradient(135deg, #f6ad55 0%, #d53f8c 100%); padding: 40px; border-radius: 20px; text-align: center; color: white; box-shadow: 0 20px 50px rgba(213, 63, 140, 0.3); margin-bottom: 30px;">
+        <h3 style="color: white; font-size: 28px; margin-bottom: 15px;">Ready to Upgrade Your Content Game?</h3>
+        <p style="font-size: 18px; margin-bottom: 25px; opacity: 0.9;">Start Video Editing with One X Media</p>
+        
+        <div style="background: rgba(185, 167, 167, 0.2); display: inline-block; padding: 15px 30px; border-radius: 10px; margin-bottom: 30px; backdrop-filter: blur(5px);">
+            <p style="font-size: 14px; margin-bottom: 5px;">Packages Starting From</p>
+            <p style="font-size: 36px; font-weight: 900; margin: 0;">₹3,000 <span style="font-size: 16px; font-weight: 400;">/ Month*</span></p>
+        </div>
+        <br>
+        <button class="btn-white" onclick="showPage('contact')" style="font-weight: 700; padding: 15px 40px; font-size: 18px;">Get a Free Quote Now</button>
+        <p style="font-size: 13px; margin-top: 20px; opacity: 0.8;">*Pricing depends on video length, complexity & platform requirements.</p>
+    </div>
+
+</div>
+
+        <div class="sidebar glass-card">
+            <div class="sidebar-title">All Services</div>
+            <a class="sidebar-link" onclick="showPage('service-seo')">Influencer Marketing</a>
+            <a class="sidebar-link" onclick="showPage('service-smm')">Social Media</a>
+            <a class="sidebar-link" onclick="showPage('service-ppc')">PPC Ads</a>
+            <a class="sidebar-link" onclick="showPage('service-web')">Web Development</a>
+            <a class="sidebar-link" onclick="showPage('service-graphic')">Graphic Design</a>
+            <a class="sidebar-link active" onclick="showPage('service-video')">Video Editing</a>
+        </div>
+    </section>
+</div>
+
+    <div id="blog" class="page-section hidden-section">
+        <div class="page-header" style="background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=1200&q=80');">
+            <h1>Our Blog</h1>
+            <p style="font-size: 18px; color: #f0f0f0;">Trends, Strategies, and Digital Marketing News</p>
+        </div>
+
+        <section class="section-padding container">
+            <div class="text-center" style="margin-bottom: 50px;">
+                <h2 class="text-purple">Latest From Our Blog</h2>
+                <p style="max-width: 600px; margin: 0 auto; color: #666;">Explore our library of 50+ articles on SEO, Social Media, and Web Development.</p>
+            </div>
+
+            <div id="blog-grid-container" class="grid-3">
+                </div>
+
+            <div class="text-center" style="margin-top: 50px;">
+                <button id="load-more-btn" class="btn-outline" onclick="loadMoreBlogs()">Load More Articles</button>
+            </div>
+        </section>
+
+        <section class="section-padding bg-light text-center">
+            <div class="container">
+                <h2 class="text-purple" style="margin-bottom: 20px;">Subscribe to our Newsletter</h2>
+                <p style="margin-bottom: 30px;">Get the latest marketing tips delivered straight to your inbox.</p>
+                <form style="max-width: 500px; margin: 0 auto; display: flex; gap: 10px;">
+                    <input type="email" placeholder="Enter your email" style="flex: 1; padding: 15px; border: 1px solid #ddd; border-radius: 5px;">
+                    <button class="btn" type="button" onclick="alert('Subscribed!')">Subscribe</button>
+                </form>
+            </div>
+        </section>
+    </div>
+
+    <div id="blog-single" class="page-section hidden-section" style="background: #fff;">
+        <div class="container" style="padding: 20px 0; border-bottom: 1px solid #eee;">
+            <button onclick="closeBlogPost()" class="btn-outline" style="border: none; padding-left: 0; display:flex; align-items:center; gap:10px;">
+                <i class="fas fa-arrow-left"></i> Back to Blog Library
+            </button>
+        </div>
+
+        <div class="container" style="margin-top: 30px;">
+            <div class="single-blog-hero">
+                <img id="single-post-img" src="" alt="Blog Cover">
+                <div class="single-blog-overlay">
+                    <span id="single-post-category" class="blog-category" style="position:relative; top:0; left:0; margin-bottom:15px; display:inline-block;">Category</span>
+                    <h1 id="single-post-title">Blog Title Goes Here</h1>
+                    <div class="blog-meta" style="color: rgba(255,255,255,0.9);">
+                        <span id="single-post-date"><i class="far fa-calendar-alt"></i> Date</span> | 
+                        <span><i class="far fa-user"></i> OneX Team</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="container section-padding" style="padding-top: 40px;">
+            <div class="row-flex" style="align-items: flex-start; gap: 50px;">
+                <div class="blog-main-content" style="flex: 2;">
+                    <div id="single-post-body">
+                        </div>
+                    
+                    <div class="share-box">
+                        <h4>Share this article:</h4>
+                        <div class="social-btns">
+                            <button class="social-btn fb"><i class="fab fa-facebook-f"></i></button>
+                            <button class="social-btn in"><i class="fab fa-linkedin-in"></i></button>
+                            <button class="social-btn wa"><i class="fab fa-whatsapp"></i></button>
+                            <button class="social-btn tw"><i class="fab fa-twitter"></i></button>
+                        </div>
+                    </div>
+
+                    <div class="feedback-section">
+                        <h3>Leave a Reply</h3>
+                        <p>Your email address will not be published. Required fields are marked *</p>
+                        <form id="commentForm" onsubmit="handleCommentSubmit(event)">
+                            <div class="form-grid">
+                                <input type="text" placeholder="Your Name *" required>
+                                <input type="email" placeholder="Your Email *" required>
+                            </div>
+                            <input type="text" placeholder="Website (Optional)">
+                            <textarea rows="5" placeholder="Write your feedback or comment here... *" required></textarea>
+                            <button type="submit" class="btn">Post Comment</button>
+                        </form>
+                    </div>
+                </div>
+
+                <div class="sidebar" style="flex: 1;">
+                    <div class="sidebar-title">Explore Services</div>
+                    <div class="sidebar-menu">
+                        <a class="sidebar-link" onclick="showPage('service-seo'); closeBlogPost()">Influencer Marketing</a>
+                        <a class="sidebar-link" onclick="showPage('service-smm'); closeBlogPost()">Social Media</a>
+                        <a class="sidebar-link" onclick="showPage('service-ppc'); closeBlogPost()">PPC Ads</a>
+                        <a class="sidebar-link" onclick="showPage('service-web'); closeBlogPost()">Web Development</a>
+                        <a class="sidebar-link" onclick="showPage('service-video'); closeBlogPost()">Video Editing</a>
+                    </div>
+                    <div class="sidebar-cta">
+                        <i class="fas fa-rocket fa-2x text-purple" style="margin-bottom:15px;"></i>
+                        <h4>Grow Your Business</h4>
+                        <p>Get a free digital audit today.</p>
+                        <button class="btn-outline" onclick="showPage('contact'); closeBlogPost()">Contact Us</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+   <div id="contact" class="page-section hidden-section">
+    
+    <div class="page-header" style="background-image: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1516387938699-a93567ec168e?auto=format&fit=crop&w=1920&q=80'); background-size: cover; background-position: center;">
+        <div class="header-overlay"></div>
+        <div class="container header-content" data-aos="fade-up">
+            <h1>Contact Us</h1>
+            <p style="font-size: 18px; opacity: 0.9;">Let's discuss your project and scale your business.</p>
+        </div>
+    </div>
+
+    <section class="section-padding container">
+        <div class="row-flex" style="align-items: stretch; gap: 40px;">
+            
+            <div class="col-half" style="display: flex; flex-direction: column; gap: 30px;">
+                
+                <div style="background: white; padding: 30px; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.05); border-left: 5px solid var(--brand-orange);">
+                    <h3 class="text-purple" style="margin-bottom: 20px;">Get in Touch</h3>
+                    
+                    <div style="display: flex; gap: 15px; margin-bottom: 20px; align-items: flex-start;">
+                        <div style="background: #fff7ed; padding: 12px; border-radius: 50%; color: var(--brand-orange);">
+                            <i class="fas fa-map-marker-alt fa-lg"></i>
+                        </div>
+                        <div>
+                            <h5 style="margin: 0; color: #333;">Visit Us</h5>
+                            <p style="margin: 5px 0 0; font-size: 14px; color: #666;">Durgakund, Varanasi, Uttar Pradesh, India</p>
+                        </div>
+                    </div>
+
+                    <div style="display: flex; gap: 15px; margin-bottom: 20px; align-items: flex-start;">
+                        <div style="background: #eef2ff; padding: 12px; border-radius: 50%; color: var(--brand-purple);">
+                            <i class="fas fa-phone-alt fa-lg"></i>
+                        </div>
+                        <div>
+                            <h5 style="margin: 0; color: #333;">Call Us</h5>
+                            <p style="margin: 5px 0 0; font-size: 14px; color: #666;">+91 8853326248</p>
+                        </div>
+                    </div>
+
+                    <div style="display: flex; gap: 15px; align-items: flex-start;">
+                        <div style="background: #f0fdf4; padding: 12px; border-radius: 50%; color: #16a34a;">
+                            <i class="fas fa-envelope fa-lg"></i>
+                        </div>
+                        <div>
+                            <h5 style="margin: 0; color: #333;">Email Us</h5>
+                            <p style="margin: 5px 0 0; font-size: 14px; color: #666;">onexmedia.net@gmail.com</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div style="height: 300px; border-radius: 15px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3607.323678564034!2d82.9976!3d25.2933!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x398e2e0432882779%3A0x6296767667d730!2sDurgakund%2C%20Varanasi%2C%20Uttar%20Pradesh!5e0!3m2!1sen!2sin!4v1645523456789!5m2!1sen!2sin" 
+                        width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy">
+                    </iframe>
+                </div>
+
+            </div>
+
+            <div class="col-half">
+                <form id="contactForm" class="service-card" style="text-align: left; padding: 40px; box-shadow: 0 20px 50px rgba(0,0,0,0.1); border-radius: 15px; background: white;">
+                    
+                    <h3 style="margin-bottom: 10px; color: var(--brand-purple);">Send a Message</h3>
+                    <p style="margin-bottom: 30px; font-size: 14px; color: #666;">Fill out the form below and we will get back to you within 24 hours.</p>
+                    
+                    <div style="margin-bottom: 20px;">
+                        <label style="font-size: 13px; font-weight: 600; color: #444; margin-bottom: 5px; display: block;">Full Name</label>
+                        <input type="text" name="name" placeholder="John Doe" required 
+                               style="width:100%; padding:15px; border:1px solid #eee; background: #f9f9f9; border-radius: 8px; outline: none; transition: 0.3s;"
+                               onfocus="this.style.borderColor='var(--brand-purple)'; this.style.background='white';"
+                               onblur="this.style.borderColor='#eee'; this.style.background='#f9f9f9';">
+                    </div>
+                    
+                    <div style="margin-bottom: 20px;">
+                        <label style="font-size: 13px; font-weight: 600; color: #444; margin-bottom: 5px; display: block;">Email Address</label>
+                        <input type="email" name="email" placeholder="john@example.com" required 
+                               style="width:100%; padding:15px; border:1px solid #eee; background: #f9f9f9; border-radius: 8px; outline: none; transition: 0.3s;"
+                               onfocus="this.style.borderColor='var(--brand-purple)'; this.style.background='white';"
+                               onblur="this.style.borderColor='#eee'; this.style.background='#f9f9f9';">
+                    </div>
+                    
+                    <div style="margin-bottom: 20px;">
+                        <label style="font-size: 13px; font-weight: 600; color: #444; margin-bottom: 5px; display: block;">Your Message</label>
+                        <textarea name="message" rows="5" placeholder="Tell us about your project..." required 
+                                  style="width:100%; padding:15px; border:1px solid #eee; background: #f9f9f9; border-radius: 8px; outline: none; transition: 0.3s; font-family: inherit;"
+                                  onfocus="this.style.borderColor='var(--brand-purple)'; this.style.background='white';"
+                                  onblur="this.style.borderColor='#eee'; this.style.background='#f9f9f9';"></textarea>
+                    </div>
+                    
+                    <input type="hidden" name="_captcha" value="false">
+
+                    <button type="submit" class="btn" style="width:100%; font-size: 16px; padding: 15px;">🚀 Send Message</button>
+                </form>
+            </div>
+
+        </div>
+    </section>
+</div>
+
+<script>
+    const form = document.getElementById("contactForm");
+
+    form.addEventListener("submit", function(e) {
+        e.preventDefault(); 
+
+        // Change button text to indicate loading
+        const btn = form.querySelector("button");
+        const originalText = btn.innerText;
+        btn.innerText = "Sending...";
+        btn.style.opacity = "0.7";
+
+        const formData = new FormData(form);
+
+        fetch("https://formsubmit.co/ajax/onexmedia.net@gmail.com", {   
+            method: "POST",
+            body: formData
+        })
+        .then(response => response.json())
+        .then(data => {
+            console.log(data); 
+            alert("Success! We have received your message.");
+            form.reset(); // Clear the form
+            btn.innerText = originalText;
+            btn.style.opacity = "1";
+        })
+        .catch(error => {
+            console.log(error); 
+            alert("Something went wrong. Please try again or WhatsApp us.");
+            btn.innerText = originalText;
+            btn.style.opacity = "1";
+        });
+    });
+</script>
+
+    <footer>
+        <div class="container" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 40px;">
+            <div class="footer-logo" onclick="showPage('home')" style="cursor: pointer; display: inline-block; margin-bottom: 15px;">
+                <img src="newlogo.jpeg" alt="OneX Media" style="height: 60px; width: auto; background: rgb(246, 243, 243); padding: 5px; border-radius: 5px;">
+            </div>
+            <div class="footer-col">
+                <h5>Email Us</h5>
+                <p>onexmedia.net@gmail.com</p>
+            </div>
+            <div class="footer-col">
+                <h5>Connect</h5>
+                <p>+91 7880903718</p>
+                <div style="margin-top:10px;">
+                    <i class="fab fa-facebook fa-lg" style="margin-right:10px;"></i>
+
+                <a href="https://www.instagram.com/onexmedia__?igsh=b2VrdTRvMW9vdDd3" target="_blank" style="color: inherit; text-decoration: none;">
+                  <i class="fab fa-instagram fa-lg" style="margin-right:10px;"></i>
+                                </a>                    
+                 <i class="fab fa-twitter fa-lg" style="margin-right:10px;"></i>
+                <a href="https://www.linkedin.com/company/one-x-media2/" target="_blank" style="color: inherit; text-decoration: none;">
+                 <i class="fab fa-linkedin fa-lg" style="margin-right:10px;"></i>                                </a>                    
+
+                                             
+                </div>
+            </div>
+            <div class="footer-col">
+                <h5>Location</h5>
+                <p>Durgakund Varanasi, UP, India</p>
+            </div>
+        </div>
+        <div class="text-center" style="margin-top: 50px; border-top: 1px solid #333; padding-top: 20px; font-size: 13px; color: #777;">
+            © 2026 OneX Media |Durgakund Varanasi, UP, India
+            <br>
+             Digital Marketing Agency
+        </div>
+    </footer>
+    <div id="ad-card-overlay" class="ad-overlay">
+    <div class="ad-card-box">
+        <div class="ad-timer-line"></div>
+        
+        <div class="ad-card-header">
+            <div class="ad-logo-wrapper">
+                <img src="logo.png" alt="OneX Media" class="ad-logo-img"> 
+                <span class="ad-brand-name">OneX<span>Media</span></span>
+            </div>
+            <button onclick="closeAdCard()" class="ad-close-btn">×</button>
+        </div>
+
+        <div class="ad-card-body">
+            <h3>✅ Trusted by 150+ Businesses Across India</h3>
+            <ul class="ad-features-list">
+                <li><i class="fas fa-check-circle"></i> Result-Driven Campaigns</li>
+                <li><i class="fas fa-check-circle"></i> Transparent Pricing</li>
+                <li><i class="fas fa-check-circle"></i> Dedicated Account Manager</li>
+            </ul>
+        </div>
+    </div>
+</div>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>
